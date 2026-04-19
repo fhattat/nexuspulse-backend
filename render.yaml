@@ -1,0 +1,27 @@
+# render.yaml - Render deployment configuration
+# https://render.com/docs/blueprint-spec
+
+services:
+  - type: web
+    name: nexuspulse-backend
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn main:app --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: GROQ_API_KEY
+        sync: false
+      - key: GROQ_MODEL_NAME
+        value: llama-3.3-70b-versatile
+      - key: APP_ENV
+        value: production
+      - key: APP_DEBUG
+        value: false
+      - key: UPLOAD_DIR
+        value: ./uploads
+      - key: CHROMA_PERSIST_DIR
+        value: ./chroma_db
+      - key: CORS_ORIGINS
+        value: https://nexuspulse-ai.vercel.app,http://localhost:5173
+      - key: PYTHON_VERSION
+        value: 3.11.9

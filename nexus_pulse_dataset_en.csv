@@ -1,0 +1,1001 @@
+Transaction_ID,Date,Product_Category,Region,Unit_Price,Quantity,Total_Revenue,Customer_Feedback,Stock_Level,Status
+1582,2024-01-01,Robot Vacuum,Middle East,595.68,3,1787.04,"Battery life is below expectations, considering a return.",63,Pending
+1340,2024-01-02,Robot Vacuum,North America,324.73,2,649.46,Customer support was too slow to resolve my technical issue.,40,Cancelled
+1081,2024-01-02,VR Headset,North America,744.13,2,1488.26,Customer support was too slow to resolve my technical issue.,46,Pending
+1009,2024-01-03,Wireless Earbuds,Middle East,176.35,2,352.7,"Build quality feels premium, but the mobile app needs an update.",56,Completed
+1032,2024-01-03,VR Headset,Europe,728.1,3,2184.3,"Elegant design, worth every penny.",72,Completed
+1232,2024-01-04,VR Headset,Middle East,594.78,2,1189.56,"Battery life is below expectations, considering a return.",93,Pending
+1501,2024-01-04,VR Headset,Europe,716.01,1,716.01,Highly recommended! The integration with other devices is seamless.,34,Completed
+1280,2024-01-04,VR Headset,Middle East,949.19,1,949.19,"The interface is smooth, but I experience occasional connectivity issues.",87,Completed
+1749,2024-01-05,Wireless Earbuds,North America,64.83,1,64.83,"Build quality feels premium, but the mobile app needs an update.",6,Cancelled
+1916,2024-01-05,Smart Watch,North America,110.42,3,331.26,"The interface is smooth, but I experience occasional connectivity issues.",64,Completed
+1855,2024-01-05,Robot Vacuum,Asia Pacific,307.86,4,1231.44,"Build quality feels premium, but the mobile app needs an update.",38,Cancelled
+1269,2024-01-06,Smart Watch,Middle East,92.22,5,461.1,"Build quality feels premium, but the mobile app needs an update.",72,Pending
+1523,2024-01-08,Robot Vacuum,Middle East,349.12,1,349.12,"The interface is smooth, but I experience occasional connectivity issues.",14,Completed
+1255,2024-01-09,VR Headset,Middle East,639.64,2,1279.28,Highly recommended! The integration with other devices is seamless.,50,Completed
+1053,2024-01-09,VR Headset,North America,897.27,3,2691.81,"Build quality feels premium, but the mobile app needs an update.",22,Completed
+1814,2024-01-09,Smart Speaker,North America,162.97,3,488.91,"Excellent product, setup was very intuitive.",81,Pending
+1510,2024-01-09,Wireless Earbuds,Asia Pacific,95.9,1,95.9,"Excellent product, setup was very intuitive.",41,Cancelled
+1302,2024-01-10,Wireless Earbuds,Asia Pacific,121.34,4,485.36,"The interface is smooth, but I experience occasional connectivity issues.",19,Pending
+1069,2024-01-10,Smart Watch,North America,116.46,1,116.46,Highly recommended! The integration with other devices is seamless.,9,Pending
+1782,2024-01-10,Smart Watch,Europe,169.35,4,677.4,Shipping was fast but the packaging arrived slightly damaged.,10,Cancelled
+1423,2024-01-11,Wireless Earbuds,North America,116.33,3,348.99,Customer support was too slow to resolve my technical issue.,81,Pending
+1663,2024-01-11,Robot Vacuum,Latin America,335.0,4,1340.0,"Battery life is below expectations, considering a return.",2,Cancelled
+1105,2024-01-12,Smart Watch,Middle East,96.79,5,483.95,Best value for money in this category.,90,Completed
+1460,2024-01-14,Wireless Earbuds,North America,163.26,5,816.3,"Build quality feels premium, but the mobile app needs an update.",63,Pending
+1898,2024-01-15,Robot Vacuum,Asia Pacific,504.97,4,2019.88,Customer support was too slow to resolve my technical issue.,89,Cancelled
+1163,2024-01-15,VR Headset,Asia Pacific,720.88,4,2883.52,"The interface is smooth, but I experience occasional connectivity issues.",91,Pending
+1988,2024-01-16,Robot Vacuum,Latin America,551.92,4,2207.68,Highly recommended! The integration with other devices is seamless.,90,Completed
+1598,2024-01-17,Robot Vacuum,Europe,300.0,3,900.0,"Excellent product, setup was very intuitive.",11,Completed
+1429,2024-01-17,Smart Speaker,Europe,189.84,2,379.68,"Excellent product, setup was very intuitive.",14,Cancelled
+1315,2024-01-19,Smart Watch,Middle East,62.15,2,124.3,Customer support was too slow to resolve my technical issue.,85,Cancelled
+1983,2024-01-20,Smart Speaker,Latin America,121.75,2,243.5,Highly recommended! The integration with other devices is seamless.,3,Completed
+1805,2024-01-22,Wireless Earbuds,Middle East,198.77,4,795.08,Highly recommended! The integration with other devices is seamless.,81,Pending
+1961,2024-01-25,Wireless Earbuds,North America,52.57,2,105.14,Highly recommended! The integration with other devices is seamless.,98,Completed
+1812,2024-01-25,Wireless Earbuds,Middle East,72.89,1,72.89,"The interface is smooth, but I experience occasional connectivity issues.",14,Pending
+1938,2024-01-25,Smart Watch,North America,50.67,4,202.68,Highly recommended! The integration with other devices is seamless.,29,Pending
+1430,2024-01-25,Wireless Earbuds,Latin America,103.31,4,413.24,"Battery life is below expectations, considering a return.",87,Cancelled
+1581,2024-01-25,Robot Vacuum,Asia Pacific,590.93,1,590.93,Highly recommended! The integration with other devices is seamless.,61,Cancelled
+1623,2024-01-26,VR Headset,Middle East,673.99,3,2021.97,"Elegant design, worth every penny.",35,Completed
+1166,2024-01-27,Robot Vacuum,Europe,321.14,2,642.28,"Excellent product, setup was very intuitive.",20,Cancelled
+1607,2024-01-27,VR Headset,Middle East,840.42,2,1680.84,Customer support was too slow to resolve my technical issue.,6,Cancelled
+1264,2024-01-28,Wireless Earbuds,Asia Pacific,167.48,5,837.4,"Build quality feels premium, but the mobile app needs an update.",87,Completed
+1891,2024-01-28,Smart Watch,Middle East,168.28,5,841.4,Highly recommended! The integration with other devices is seamless.,48,Pending
+1112,2024-01-28,VR Headset,Latin America,717.89,1,717.89,Shipping was fast but the packaging arrived slightly damaged.,93,Cancelled
+1437,2024-01-29,Smart Watch,Latin America,107.05,5,535.25,"Excellent product, setup was very intuitive.",64,Completed
+1692,2024-01-30,Robot Vacuum,Asia Pacific,422.13,5,2110.65,"The interface is smooth, but I experience occasional connectivity issues.",99,Completed
+1944,2024-02-01,Smart Watch,Asia Pacific,133.15,5,665.75,Shipping was fast but the packaging arrived slightly damaged.,6,Cancelled
+2000,2024-02-03,Wireless Earbuds,Latin America,113.69,5,568.45,Customer support was too slow to resolve my technical issue.,8,Cancelled
+1809,2024-02-04,VR Headset,Latin America,722.99,3,2168.97,Shipping was fast but the packaging arrived slightly damaged.,86,Pending
+1669,2024-02-05,Wireless Earbuds,Middle East,102.88,4,411.52,"The interface is smooth, but I experience occasional connectivity issues.",76,Pending
+1671,2024-02-05,VR Headset,North America,790.28,2,1580.56,Shipping was fast but the packaging arrived slightly damaged.,31,Completed
+1606,2024-02-06,Robot Vacuum,North America,326.61,2,653.22,"The interface is smooth, but I experience occasional connectivity issues.",62,Cancelled
+1670,2024-02-08,VR Headset,Europe,767.23,2,1534.46,"The interface is smooth, but I experience occasional connectivity issues.",33,Pending
+1170,2024-02-08,Smart Speaker,North America,190.11,2,380.22,"Build quality feels premium, but the mobile app needs an update.",13,Cancelled
+1187,2024-02-08,Smart Watch,Asia Pacific,160.97,1,160.97,"Excellent product, setup was very intuitive.",95,Completed
+1583,2024-02-09,Wireless Earbuds,Asia Pacific,144.98,5,724.9,"Build quality feels premium, but the mobile app needs an update.",72,Completed
+1886,2024-02-09,Wireless Earbuds,Latin America,153.36,2,306.72,"Build quality feels premium, but the mobile app needs an update.",71,Completed
+1681,2024-02-09,Smart Speaker,Middle East,150.87,1,150.87,Shipping was fast but the packaging arrived slightly damaged.,47,Pending
+1650,2024-02-11,Smart Watch,Middle East,197.56,1,197.56,"Elegant design, worth every penny.",24,Pending
+1299,2024-02-11,VR Headset,Asia Pacific,826.94,2,1653.88,"Build quality feels premium, but the mobile app needs an update.",43,Pending
+1844,2024-02-13,Wireless Earbuds,Asia Pacific,159.86,2,319.72,Highly recommended! The integration with other devices is seamless.,82,Completed
+1343,2024-02-14,VR Headset,Europe,711.61,1,711.61,"The interface is smooth, but I experience occasional connectivity issues.",43,Cancelled
+1040,2024-02-15,Smart Speaker,Europe,152.3,1,152.3,Shipping was fast but the packaging arrived slightly damaged.,20,Completed
+1017,2024-02-15,Smart Watch,Asia Pacific,60.4,4,241.6,"The interface is smooth, but I experience occasional connectivity issues.",70,Pending
+1125,2024-02-16,Robot Vacuum,Europe,467.86,1,467.86,Shipping was fast but the packaging arrived slightly damaged.,32,Pending
+1256,2024-02-17,VR Headset,Latin America,576.94,4,2307.76,"Battery life is below expectations, considering a return.",90,Pending
+1834,2024-02-18,Wireless Earbuds,Latin America,192.36,4,769.44,Customer support was too slow to resolve my technical issue.,24,Completed
+1816,2024-02-18,Smart Speaker,Asia Pacific,143.84,1,143.84,Customer support was too slow to resolve my technical issue.,57,Completed
+1030,2024-02-19,Wireless Earbuds,Europe,198.52,1,198.52,Highly recommended! The integration with other devices is seamless.,4,Cancelled
+1764,2024-02-19,Smart Speaker,Middle East,118.16,4,472.64,Best value for money in this category.,99,Completed
+1802,2024-02-20,Wireless Earbuds,Asia Pacific,151.71,2,303.42,"Elegant design, worth every penny.",76,Cancelled
+1695,2024-02-20,Robot Vacuum,Europe,455.59,2,911.18,"Excellent product, setup was very intuitive.",62,Pending
+1158,2024-02-21,VR Headset,Middle East,786.23,3,2358.69,Highly recommended! The integration with other devices is seamless.,10,Pending
+1063,2024-02-22,Smart Watch,Europe,125.63,2,251.26,Best value for money in this category.,27,Cancelled
+1172,2024-02-23,Robot Vacuum,Asia Pacific,502.24,1,502.24,Customer support was too slow to resolve my technical issue.,88,Completed
+1408,2024-02-23,VR Headset,Middle East,809.81,2,1619.62,Customer support was too slow to resolve my technical issue.,6,Completed
+1903,2024-02-23,VR Headset,Middle East,785.61,4,3142.44,"Build quality feels premium, but the mobile app needs an update.",12,Pending
+1739,2024-02-24,Wireless Earbuds,Middle East,84.78,4,339.12,Highly recommended! The integration with other devices is seamless.,50,Pending
+1026,2024-02-26,Smart Watch,North America,63.78,1,63.78,"Elegant design, worth every penny.",18,Completed
+1611,2024-02-26,Smart Speaker,North America,195.4,3,586.2,Shipping was fast but the packaging arrived slightly damaged.,93,Cancelled
+1976,2024-02-26,Robot Vacuum,Europe,474.98,5,2374.9,Customer support was too slow to resolve my technical issue.,28,Completed
+1791,2024-02-26,Robot Vacuum,Europe,457.91,5,2289.55,Customer support was too slow to resolve my technical issue.,6,Pending
+1116,2024-02-28,Smart Speaker,North America,129.14,2,258.28,Shipping was fast but the packaging arrived slightly damaged.,70,Cancelled
+1714,2024-02-29,VR Headset,Middle East,585.07,1,585.07,"The interface is smooth, but I experience occasional connectivity issues.",94,Cancelled
+1379,2024-02-29,VR Headset,Middle East,607.58,4,2430.32,"The interface is smooth, but I experience occasional connectivity issues.",6,Cancelled
+1570,2024-03-02,Smart Watch,North America,86.46,2,172.92,Highly recommended! The integration with other devices is seamless.,24,Completed
+1075,2024-03-02,Wireless Earbuds,Latin America,113.89,3,341.67,"Battery life is below expectations, considering a return.",51,Cancelled
+1243,2024-03-03,Smart Watch,Asia Pacific,130.69,4,522.76,"The interface is smooth, but I experience occasional connectivity issues.",89,Completed
+1926,2024-03-03,Wireless Earbuds,Asia Pacific,113.37,3,340.11,"Build quality feels premium, but the mobile app needs an update.",29,Pending
+1656,2024-03-04,VR Headset,Middle East,685.76,2,1371.52,Highly recommended! The integration with other devices is seamless.,38,Cancelled
+1307,2024-03-05,Wireless Earbuds,Asia Pacific,170.45,3,511.35,"Elegant design, worth every penny.",11,Completed
+1984,2024-03-07,Smart Watch,Latin America,185.01,3,555.03,"The interface is smooth, but I experience occasional connectivity issues.",45,Pending
+1201,2024-03-08,VR Headset,North America,859.72,1,859.72,"The interface is smooth, but I experience occasional connectivity issues.",13,Pending
+1244,2024-03-09,Smart Speaker,Europe,120.56,4,482.24,Customer support was too slow to resolve my technical issue.,70,Completed
+1473,2024-03-09,Wireless Earbuds,Europe,192.27,2,384.54,Best value for money in this category.,21,Cancelled
+1507,2024-03-10,VR Headset,Middle East,721.09,5,3605.45,"Excellent product, setup was very intuitive.",97,Completed
+1885,2024-03-11,Smart Speaker,Asia Pacific,102.37,1,102.37,"The interface is smooth, but I experience occasional connectivity issues.",28,Pending
+1389,2024-03-13,VR Headset,Latin America,626.63,2,1253.26,Shipping was fast but the packaging arrived slightly damaged.,93,Pending
+1289,2024-03-13,Smart Watch,Latin America,108.12,5,540.6,Best value for money in this category.,88,Pending
+1249,2024-03-14,Smart Speaker,Latin America,79.57,2,159.14,Shipping was fast but the packaging arrived slightly damaged.,39,Cancelled
+1029,2024-03-18,Smart Watch,Europe,176.56,5,882.8,Best value for money in this category.,60,Cancelled
+1797,2024-03-18,Smart Watch,Middle East,112.62,3,337.86,Best value for money in this category.,2,Cancelled
+1755,2024-03-20,Smart Speaker,Europe,66.94,3,200.82,"Build quality feels premium, but the mobile app needs an update.",13,Cancelled
+1571,2024-03-21,Wireless Earbuds,Middle East,98.05,2,196.1,"Battery life is below expectations, considering a return.",1,Completed
+1765,2024-03-22,Robot Vacuum,Asia Pacific,501.92,4,2007.68,"Battery life is below expectations, considering a return.",66,Pending
+1574,2024-03-22,Smart Speaker,Asia Pacific,110.92,4,443.68,"The interface is smooth, but I experience occasional connectivity issues.",73,Cancelled
+1298,2024-03-25,Wireless Earbuds,Asia Pacific,191.77,1,191.77,"Build quality feels premium, but the mobile app needs an update.",61,Cancelled
+1709,2024-03-25,Smart Speaker,Asia Pacific,92.39,2,184.78,"Build quality feels premium, but the mobile app needs an update.",94,Cancelled
+1374,2024-03-25,Smart Watch,Europe,124.32,5,621.6,"Build quality feels premium, but the mobile app needs an update.",62,Pending
+1496,2024-03-26,Smart Watch,North America,176.01,1,176.01,"The interface is smooth, but I experience occasional connectivity issues.",53,Completed
+1596,2024-03-26,VR Headset,Asia Pacific,656.42,4,2625.68,"The interface is smooth, but I experience occasional connectivity issues.",46,Cancelled
+1353,2024-03-26,VR Headset,North America,696.45,1,696.45,Best value for money in this category.,66,Completed
+1869,2024-03-27,Smart Speaker,Asia Pacific,149.92,4,599.68,"Battery life is below expectations, considering a return.",89,Completed
+1597,2024-03-28,VR Headset,Latin America,879.15,2,1758.3,"Battery life is below expectations, considering a return.",62,Cancelled
+1411,2024-03-29,Robot Vacuum,Asia Pacific,597.67,3,1793.01,Shipping was fast but the packaging arrived slightly damaged.,10,Pending
+1911,2024-03-29,Wireless Earbuds,Middle East,177.57,3,532.71,Best value for money in this category.,77,Pending
+1418,2024-03-30,Wireless Earbuds,North America,85.8,4,343.2,Best value for money in this category.,88,Pending
+1757,2024-03-31,Smart Watch,Asia Pacific,125.53,3,376.59,"Build quality feels premium, but the mobile app needs an update.",4,Cancelled
+1190,2024-04-01,VR Headset,Middle East,960.48,4,3841.92,"The interface is smooth, but I experience occasional connectivity issues.",41,Pending
+1905,2024-04-02,Smart Speaker,Latin America,161.79,2,323.58,Customer support was too slow to resolve my technical issue.,87,Completed
+1193,2024-04-02,Smart Speaker,Middle East,148.22,1,148.22,"Elegant design, worth every penny.",79,Completed
+1892,2024-04-02,Robot Vacuum,Latin America,509.41,1,509.41,"Elegant design, worth every penny.",62,Cancelled
+1135,2024-04-03,Smart Speaker,Europe,105.41,2,210.82,"Excellent product, setup was very intuitive.",90,Completed
+1610,2024-04-05,Robot Vacuum,North America,513.43,5,2567.15,Highly recommended! The integration with other devices is seamless.,14,Pending
+1284,2024-04-05,Robot Vacuum,Asia Pacific,301.47,1,301.47,Highly recommended! The integration with other devices is seamless.,4,Pending
+1786,2024-04-06,Robot Vacuum,Middle East,509.65,4,2038.6,Best value for money in this category.,74,Pending
+1123,2024-04-07,VR Headset,North America,553.76,2,1107.52,Shipping was fast but the packaging arrived slightly damaged.,77,Completed
+1751,2024-04-07,Wireless Earbuds,Europe,93.61,3,280.83,"The interface is smooth, but I experience occasional connectivity issues.",52,Pending
+1503,2024-04-07,Smart Watch,Middle East,103.43,1,103.43,"The interface is smooth, but I experience occasional connectivity issues.",24,Completed
+1036,2024-04-08,Wireless Earbuds,Asia Pacific,128.71,3,386.13,Customer support was too slow to resolve my technical issue.,26,Pending
+1169,2024-04-09,Robot Vacuum,North America,400.87,1,400.87,"The interface is smooth, but I experience occasional connectivity issues.",88,Pending
+1154,2024-04-10,Smart Watch,Middle East,54.15,4,216.6,"Elegant design, worth every penny.",33,Cancelled
+1526,2024-04-11,Smart Watch,Asia Pacific,193.47,5,967.35,"Battery life is below expectations, considering a return.",99,Pending
+1344,2024-04-13,Smart Watch,Latin America,164.39,1,164.39,"Elegant design, worth every penny.",0,Cancelled
+1604,2024-04-13,VR Headset,Middle East,874.52,4,3498.08,Shipping was fast but the packaging arrived slightly damaged.,31,Completed
+1747,2024-04-14,Smart Speaker,Europe,180.94,1,180.94,Best value for money in this category.,43,Cancelled
+1421,2024-04-14,Wireless Earbuds,North America,149.97,3,449.91,"Elegant design, worth every penny.",61,Completed
+1579,2024-04-14,Smart Watch,North America,55.58,5,277.9,"The interface is smooth, but I experience occasional connectivity issues.",30,Completed
+1361,2024-04-14,Smart Speaker,North America,150.74,3,452.22,"Battery life is below expectations, considering a return.",92,Cancelled
+1220,2024-04-14,Smart Watch,Middle East,82.82,5,414.1,"The interface is smooth, but I experience occasional connectivity issues.",4,Pending
+1019,2024-04-15,Smart Speaker,Europe,179.25,1,179.25,Shipping was fast but the packaging arrived slightly damaged.,51,Pending
+1130,2024-04-16,Wireless Earbuds,Europe,87.75,2,175.5,Shipping was fast but the packaging arrived slightly damaged.,88,Completed
+1861,2024-04-17,Smart Watch,Latin America,143.31,3,429.93,Shipping was fast but the packaging arrived slightly damaged.,91,Cancelled
+1837,2024-04-17,Smart Speaker,North America,64.72,2,129.44,Highly recommended! The integration with other devices is seamless.,62,Pending
+1399,2024-04-19,Wireless Earbuds,Europe,188.92,4,755.68,Best value for money in this category.,85,Completed
+1448,2024-04-20,Wireless Earbuds,Latin America,59.72,4,238.88,Customer support was too slow to resolve my technical issue.,54,Cancelled
+1998,2024-04-20,VR Headset,North America,964.65,1,964.65,Shipping was fast but the packaging arrived slightly damaged.,43,Cancelled
+1547,2024-04-21,Wireless Earbuds,Middle East,130.15,3,390.45,"Excellent product, setup was very intuitive.",83,Cancelled
+1242,2024-04-21,Wireless Earbuds,Europe,161.84,3,485.52,Best value for money in this category.,91,Pending
+1555,2024-04-22,Robot Vacuum,Asia Pacific,596.69,1,596.69,"Excellent product, setup was very intuitive.",26,Cancelled
+1922,2024-04-22,Robot Vacuum,Europe,319.09,4,1276.36,Shipping was fast but the packaging arrived slightly damaged.,23,Pending
+1854,2024-04-23,VR Headset,Middle East,903.88,5,4519.4,"Build quality feels premium, but the mobile app needs an update.",94,Pending
+1795,2024-04-24,Smart Speaker,North America,86.41,5,432.05,Best value for money in this category.,20,Cancelled
+1677,2024-04-25,Wireless Earbuds,Asia Pacific,120.27,4,481.08,Highly recommended! The integration with other devices is seamless.,65,Completed
+1140,2024-04-25,Robot Vacuum,Latin America,488.29,4,1953.16,"Build quality feels premium, but the mobile app needs an update.",74,Cancelled
+1199,2024-04-26,Wireless Earbuds,Latin America,90.76,5,453.8,Highly recommended! The integration with other devices is seamless.,37,Cancelled
+1054,2024-04-26,Wireless Earbuds,Middle East,87.3,1,87.3,Customer support was too slow to resolve my technical issue.,11,Cancelled
+1475,2024-04-27,Robot Vacuum,Middle East,469.55,4,1878.2,"Battery life is below expectations, considering a return.",25,Cancelled
+1167,2024-04-28,Wireless Earbuds,North America,88.01,2,176.02,"The interface is smooth, but I experience occasional connectivity issues.",96,Completed
+1924,2024-04-28,VR Headset,Latin America,594.28,3,1782.84,Customer support was too slow to resolve my technical issue.,44,Pending
+1021,2024-04-28,Robot Vacuum,Latin America,567.56,3,1702.68,"Excellent product, setup was very intuitive.",33,Completed
+1534,2024-04-29,Robot Vacuum,Asia Pacific,485.27,3,1455.81,Shipping was fast but the packaging arrived slightly damaged.,69,Cancelled
+1446,2024-04-30,Smart Speaker,Middle East,170.51,4,682.04,"Battery life is below expectations, considering a return.",84,Completed
+1647,2024-05-01,Smart Watch,Latin America,147.02,4,588.08,Customer support was too slow to resolve my technical issue.,65,Cancelled
+1838,2024-05-01,Smart Watch,Asia Pacific,149.87,4,599.48,"Build quality feels premium, but the mobile app needs an update.",27,Completed
+1546,2024-05-02,Smart Watch,Middle East,176.32,2,352.64,"Elegant design, worth every penny.",52,Pending
+1628,2024-05-02,Smart Watch,Europe,92.64,4,370.56,"Build quality feels premium, but the mobile app needs an update.",59,Pending
+1664,2024-05-02,Smart Speaker,North America,111.28,5,556.4,Customer support was too slow to resolve my technical issue.,88,Cancelled
+1129,2024-05-03,Wireless Earbuds,Asia Pacific,190.29,1,190.29,Customer support was too slow to resolve my technical issue.,29,Cancelled
+1580,2024-05-04,Smart Watch,Middle East,160.68,2,321.36,"Elegant design, worth every penny.",34,Pending
+1067,2024-05-05,Wireless Earbuds,Middle East,113.28,1,113.28,"Excellent product, setup was very intuitive.",77,Completed
+1899,2024-05-05,Wireless Earbuds,Asia Pacific,190.56,4,762.24,"The interface is smooth, but I experience occasional connectivity issues.",35,Cancelled
+1734,2024-05-07,VR Headset,Latin America,913.01,4,3652.04,"Build quality feels premium, but the mobile app needs an update.",67,Completed
+1893,2024-05-07,Robot Vacuum,North America,579.56,5,2897.8,Customer support was too slow to resolve my technical issue.,21,Completed
+1895,2024-05-09,Wireless Earbuds,Latin America,111.32,2,222.64,"Build quality feels premium, but the mobile app needs an update.",99,Completed
+1966,2024-05-10,Wireless Earbuds,Asia Pacific,105.76,1,105.76,Best value for money in this category.,6,Cancelled
+1338,2024-05-11,Robot Vacuum,Middle East,403.51,3,1210.53,"Elegant design, worth every penny.",81,Completed
+1969,2024-05-12,VR Headset,North America,598.4,3,1795.2,Highly recommended! The integration with other devices is seamless.,26,Completed
+1469,2024-05-12,Smart Speaker,Asia Pacific,114.66,4,458.64,Shipping was fast but the packaging arrived slightly damaged.,88,Completed
+1324,2024-05-13,Smart Speaker,Middle East,51.03,3,153.09,Highly recommended! The integration with other devices is seamless.,46,Pending
+1099,2024-05-13,VR Headset,Asia Pacific,614.45,2,1228.9,"The interface is smooth, but I experience occasional connectivity issues.",21,Completed
+1106,2024-05-14,VR Headset,Europe,977.39,1,977.39,Best value for money in this category.,73,Cancelled
+1246,2024-05-14,Robot Vacuum,Europe,391.83,4,1567.32,Customer support was too slow to resolve my technical issue.,41,Pending
+1488,2024-05-15,Wireless Earbuds,North America,93.51,2,187.02,"Elegant design, worth every penny.",23,Completed
+1668,2024-05-15,Smart Watch,Asia Pacific,66.82,5,334.1,Best value for money in this category.,87,Pending
+1486,2024-05-16,Smart Watch,Latin America,99.81,1,99.81,Customer support was too slow to resolve my technical issue.,15,Pending
+1753,2024-05-16,Wireless Earbuds,North America,152.51,1,152.51,"The interface is smooth, but I experience occasional connectivity issues.",60,Completed
+1356,2024-05-18,Smart Watch,Asia Pacific,78.55,3,235.65,"Excellent product, setup was very intuitive.",33,Completed
+1728,2024-05-21,Wireless Earbuds,Asia Pacific,185.07,2,370.14,"The interface is smooth, but I experience occasional connectivity issues.",91,Pending
+1402,2024-05-21,Smart Watch,North America,88.38,5,441.9,Customer support was too slow to resolve my technical issue.,70,Pending
+1516,2024-05-21,Robot Vacuum,Europe,394.61,5,1973.05,Customer support was too slow to resolve my technical issue.,62,Pending
+1151,2024-05-22,VR Headset,Middle East,963.05,1,963.05,"Build quality feels premium, but the mobile app needs an update.",75,Completed
+1355,2024-05-22,Smart Watch,Asia Pacific,186.43,1,186.43,"Battery life is below expectations, considering a return.",23,Pending
+1698,2024-05-22,VR Headset,Asia Pacific,751.54,2,1503.08,"Elegant design, worth every penny.",87,Pending
+1750,2024-05-22,Smart Speaker,Asia Pacific,184.86,3,554.58,Shipping was fast but the packaging arrived slightly damaged.,98,Pending
+1543,2024-05-23,Wireless Earbuds,Europe,84.96,1,84.96,Shipping was fast but the packaging arrived slightly damaged.,20,Cancelled
+1536,2024-05-24,Smart Watch,Latin America,182.69,2,365.38,Shipping was fast but the packaging arrived slightly damaged.,71,Cancelled
+1308,2024-05-24,VR Headset,Latin America,703.91,2,1407.82,"The interface is smooth, but I experience occasional connectivity issues.",67,Pending
+1999,2024-05-24,Smart Speaker,Latin America,75.77,5,378.85,Best value for money in this category.,13,Pending
+1440,2024-05-25,Wireless Earbuds,Europe,62.95,1,62.95,"The interface is smooth, but I experience occasional connectivity issues.",67,Completed
+1875,2024-05-26,Smart Speaker,North America,57.61,2,115.22,"Excellent product, setup was very intuitive.",71,Completed
+1258,2024-05-28,Smart Watch,North America,149.59,3,448.77,Highly recommended! The integration with other devices is seamless.,54,Cancelled
+1649,2024-05-29,VR Headset,Europe,633.61,4,2534.44,Shipping was fast but the packaging arrived slightly damaged.,0,Completed
+1883,2024-05-29,Wireless Earbuds,North America,147.68,5,738.4,Customer support was too slow to resolve my technical issue.,97,Cancelled
+1003,2024-05-30,Smart Watch,Europe,171.28,1,171.28,"Build quality feels premium, but the mobile app needs an update.",84,Cancelled
+1620,2024-05-30,Robot Vacuum,Europe,585.54,2,1171.08,"Elegant design, worth every penny.",27,Completed
+1321,2024-05-30,VR Headset,Middle East,586.75,3,1760.25,"Excellent product, setup was very intuitive.",53,Completed
+1804,2024-05-31,Smart Watch,Asia Pacific,95.78,3,287.34,"Battery life is below expectations, considering a return.",55,Cancelled
+1537,2024-06-01,Robot Vacuum,Europe,525.84,4,2103.36,"Battery life is below expectations, considering a return.",66,Cancelled
+1177,2024-06-01,Robot Vacuum,Europe,539.39,2,1078.78,"Elegant design, worth every penny.",72,Pending
+1771,2024-06-02,Smart Watch,Middle East,162.94,1,162.94,"The interface is smooth, but I experience occasional connectivity issues.",50,Pending
+1465,2024-06-02,Wireless Earbuds,Europe,110.92,5,554.6,Highly recommended! The integration with other devices is seamless.,74,Completed
+1414,2024-06-02,Wireless Earbuds,Europe,194.17,3,582.51,"Build quality feels premium, but the mobile app needs an update.",35,Cancelled
+1721,2024-06-03,VR Headset,Europe,799.18,4,3196.72,"Build quality feels premium, but the mobile app needs an update.",51,Cancelled
+1719,2024-06-03,Wireless Earbuds,Europe,103.15,5,515.75,"Elegant design, worth every penny.",72,Cancelled
+1396,2024-06-03,Wireless Earbuds,North America,143.98,4,575.92,Customer support was too slow to resolve my technical issue.,53,Cancelled
+1138,2024-06-04,Wireless Earbuds,North America,129.56,4,518.24,"The interface is smooth, but I experience occasional connectivity issues.",80,Cancelled
+1993,2024-06-04,Robot Vacuum,Europe,398.4,4,1593.6,Highly recommended! The integration with other devices is seamless.,17,Pending
+1790,2024-06-04,Smart Speaker,Europe,88.7,2,177.4,Best value for money in this category.,97,Pending
+1006,2024-06-05,Robot Vacuum,Latin America,372.11,3,1116.33,Highly recommended! The integration with other devices is seamless.,23,Completed
+1985,2024-06-06,Smart Watch,Latin America,138.51,2,277.02,Shipping was fast but the packaging arrived slightly damaged.,1,Pending
+1217,2024-06-07,Smart Watch,Latin America,167.66,5,838.3,Highly recommended! The integration with other devices is seamless.,47,Cancelled
+1590,2024-06-08,Wireless Earbuds,Middle East,152.82,4,611.28,Best value for money in this category.,58,Pending
+1179,2024-06-09,Wireless Earbuds,Latin America,97.38,3,292.14,"Battery life is below expectations, considering a return.",9,Completed
+1680,2024-06-09,Robot Vacuum,North America,542.49,3,1627.47,"The interface is smooth, but I experience occasional connectivity issues.",58,Cancelled
+1626,2024-06-11,Smart Watch,Europe,189.31,3,567.93,"Excellent product, setup was very intuitive.",49,Pending
+1064,2024-06-12,Smart Speaker,North America,137.71,1,137.71,"Excellent product, setup was very intuitive.",64,Completed
+1331,2024-06-12,Smart Watch,Europe,52.57,2,105.14,Highly recommended! The integration with other devices is seamless.,2,Cancelled
+1951,2024-06-14,Robot Vacuum,Europe,560.32,1,560.32,"The interface is smooth, but I experience occasional connectivity issues.",49,Cancelled
+1933,2024-06-14,Smart Watch,North America,140.06,3,420.18,"Battery life is below expectations, considering a return.",12,Cancelled
+1436,2024-06-14,VR Headset,Europe,743.65,3,2230.95,"Build quality feels premium, but the mobile app needs an update.",10,Completed
+1132,2024-06-14,Smart Watch,North America,83.48,3,250.44,Highly recommended! The integration with other devices is seamless.,75,Completed
+1183,2024-06-17,VR Headset,North America,916.37,2,1832.74,"Battery life is below expectations, considering a return.",7,Completed
+1859,2024-06-17,Smart Speaker,Middle East,92.6,4,370.4,"Battery life is below expectations, considering a return.",93,Pending
+1102,2024-06-17,VR Headset,North America,582.94,1,582.94,Customer support was too slow to resolve my technical issue.,20,Completed
+1963,2024-06-18,Wireless Earbuds,North America,67.67,2,135.34,Best value for money in this category.,68,Completed
+1186,2024-06-18,Robot Vacuum,Latin America,426.17,4,1704.68,Shipping was fast but the packaging arrived slightly damaged.,21,Completed
+1856,2024-06-18,Smart Speaker,Asia Pacific,104.45,4,417.8,Customer support was too slow to resolve my technical issue.,82,Cancelled
+1769,2024-06-19,VR Headset,North America,715.26,4,2861.04,Highly recommended! The integration with other devices is seamless.,27,Pending
+1995,2024-06-19,Robot Vacuum,Middle East,355.92,5,1779.6,Shipping was fast but the packaging arrived slightly damaged.,80,Completed
+1708,2024-06-19,Smart Speaker,Middle East,113.07,3,339.21,"Excellent product, setup was very intuitive.",61,Cancelled
+1631,2024-06-20,Robot Vacuum,Latin America,577.91,2,1155.82,"The interface is smooth, but I experience occasional connectivity issues.",31,Cancelled
+1517,2024-06-22,VR Headset,Latin America,777.9,1,777.9,Customer support was too slow to resolve my technical issue.,15,Cancelled
+1428,2024-06-23,Smart Speaker,Europe,105.71,2,211.42,Shipping was fast but the packaging arrived slightly damaged.,21,Pending
+1133,2024-06-23,Wireless Earbuds,Europe,141.63,2,283.26,Best value for money in this category.,7,Cancelled
+1142,2024-06-24,Robot Vacuum,Europe,486.65,4,1946.6,"Build quality feels premium, but the mobile app needs an update.",17,Completed
+1380,2024-06-24,Robot Vacuum,Latin America,593.65,1,593.65,"Excellent product, setup was very intuitive.",85,Pending
+1502,2024-06-26,VR Headset,Europe,619.01,4,2476.04,"Excellent product, setup was very intuitive.",38,Cancelled
+1490,2024-06-28,Smart Speaker,North America,112.19,4,448.76,"The interface is smooth, but I experience occasional connectivity issues.",70,Cancelled
+1767,2024-06-28,Wireless Earbuds,Latin America,132.34,4,529.36,"Build quality feels premium, but the mobile app needs an update.",58,Completed
+1865,2024-06-29,Wireless Earbuds,Latin America,75.95,4,303.8,"Battery life is below expectations, considering a return.",54,Pending
+1037,2024-06-29,Robot Vacuum,Middle East,516.29,3,1548.87,"Elegant design, worth every penny.",100,Cancelled
+1731,2024-06-30,Smart Watch,Europe,129.5,3,388.5,"Elegant design, worth every penny.",13,Cancelled
+1823,2024-06-30,Robot Vacuum,Middle East,472.97,3,1418.91,Best value for money in this category.,20,Cancelled
+1225,2024-07-01,Wireless Earbuds,Europe,198.42,1,198.42,Shipping was fast but the packaging arrived slightly damaged.,56,Pending
+1661,2024-07-01,Wireless Earbuds,Middle East,197.58,2,395.16,"Battery life is below expectations, considering a return.",80,Pending
+1250,2024-07-03,VR Headset,Latin America,834.4,4,3337.6,"Elegant design, worth every penny.",3,Pending
+1781,2024-07-04,VR Headset,Asia Pacific,776.37,1,776.37,"Elegant design, worth every penny.",56,Pending
+1188,2024-07-05,Smart Watch,North America,148.84,4,595.36,"Build quality feels premium, but the mobile app needs an update.",21,Pending
+1267,2024-07-06,Smart Watch,Latin America,149.7,5,748.5,"The interface is smooth, but I experience occasional connectivity issues.",94,Cancelled
+1034,2024-07-06,VR Headset,Asia Pacific,531.22,3,1593.66,"Build quality feels premium, but the mobile app needs an update.",89,Cancelled
+1841,2024-07-07,Wireless Earbuds,Latin America,57.81,2,115.62,Highly recommended! The integration with other devices is seamless.,2,Completed
+1584,2024-07-07,VR Headset,Europe,891.97,5,4459.85,"Elegant design, worth every penny.",58,Completed
+1252,2024-07-08,VR Headset,Middle East,955.24,5,4776.2,"Excellent product, setup was very intuitive.",57,Cancelled
+1152,2024-07-09,VR Headset,Middle East,630.51,3,1891.53,Highly recommended! The integration with other devices is seamless.,52,Cancelled
+1952,2024-07-10,Robot Vacuum,Middle East,402.06,5,2010.3,Shipping was fast but the packaging arrived slightly damaged.,86,Cancelled
+1725,2024-07-10,Wireless Earbuds,Asia Pacific,80.21,2,160.42,"Excellent product, setup was very intuitive.",80,Pending
+1888,2024-07-11,Wireless Earbuds,Latin America,181.36,1,181.36,Highly recommended! The integration with other devices is seamless.,60,Cancelled
+1148,2024-07-12,Wireless Earbuds,Asia Pacific,187.39,5,936.95,"Excellent product, setup was very intuitive.",17,Pending
+1173,2024-07-12,Smart Speaker,Middle East,142.22,1,142.22,Best value for money in this category.,29,Pending
+1937,2024-07-13,Robot Vacuum,Middle East,595.89,4,2383.56,Highly recommended! The integration with other devices is seamless.,50,Completed
+1120,2024-07-13,Wireless Earbuds,Middle East,83.63,2,167.26,"Build quality feels premium, but the mobile app needs an update.",40,Completed
+1853,2024-07-13,Wireless Earbuds,North America,183.58,5,917.9,Best value for money in this category.,14,Completed
+1980,2024-07-13,Smart Speaker,North America,179.69,3,539.07,"Elegant design, worth every penny.",83,Completed
+1717,2024-07-14,Smart Watch,Asia Pacific,89.01,2,178.02,"Build quality feels premium, but the mobile app needs an update.",67,Completed
+1050,2024-07-14,Smart Speaker,Europe,158.13,4,632.52,Customer support was too slow to resolve my technical issue.,35,Pending
+1128,2024-07-14,VR Headset,Latin America,615.86,5,3079.3,"Build quality feels premium, but the mobile app needs an update.",99,Pending
+1715,2024-07-16,Smart Speaker,Asia Pacific,193.58,1,193.58,"Battery life is below expectations, considering a return.",94,Cancelled
+1706,2024-07-16,Smart Speaker,Latin America,156.82,3,470.46,Best value for money in this category.,54,Completed
+1986,2024-07-16,Robot Vacuum,Europe,301.74,4,1206.96,Shipping was fast but the packaging arrived slightly damaged.,98,Pending
+1736,2024-07-18,VR Headset,Europe,610.87,4,2443.48,Best value for money in this category.,38,Pending
+1881,2024-07-18,Wireless Earbuds,Latin America,168.56,4,674.24,"Excellent product, setup was very intuitive.",18,Completed
+1049,2024-07-18,Smart Watch,Latin America,187.94,3,563.82,Best value for money in this category.,20,Cancelled
+1972,2024-07-19,Smart Watch,North America,69.96,5,349.8,"Battery life is below expectations, considering a return.",16,Completed
+1262,2024-07-19,VR Headset,Asia Pacific,785.38,2,1570.76,"Elegant design, worth every penny.",64,Completed
+1529,2024-07-19,Smart Watch,North America,119.1,5,595.5,"The interface is smooth, but I experience occasional connectivity issues.",26,Cancelled
+1076,2024-07-20,Smart Speaker,North America,95.84,3,287.52,Best value for money in this category.,65,Completed
+1642,2024-07-20,Wireless Earbuds,North America,124.21,4,496.84,Customer support was too slow to resolve my technical issue.,65,Pending
+1688,2024-07-20,VR Headset,North America,892.92,3,2678.76,Best value for money in this category.,6,Cancelled
+1362,2024-07-21,VR Headset,Europe,864.26,4,3457.04,"The interface is smooth, but I experience occasional connectivity issues.",0,Pending
+1735,2024-07-21,Wireless Earbuds,Europe,59.91,1,59.91,"The interface is smooth, but I experience occasional connectivity issues.",68,Pending
+1970,2024-07-22,Robot Vacuum,Middle East,591.3,2,1182.6,Best value for money in this category.,10,Pending
+1522,2024-07-24,Smart Speaker,Asia Pacific,116.37,3,349.11,"Build quality feels premium, but the mobile app needs an update.",3,Cancelled
+1358,2024-07-25,Smart Watch,Latin America,97.81,5,489.05,Shipping was fast but the packaging arrived slightly damaged.,23,Pending
+1387,2024-07-26,Wireless Earbuds,Middle East,51.27,1,51.27,Customer support was too slow to resolve my technical issue.,7,Completed
+1967,2024-07-26,Smart Watch,Europe,128.81,3,386.43,Best value for money in this category.,32,Cancelled
+1949,2024-07-27,Robot Vacuum,Europe,561.75,2,1123.5,Customer support was too slow to resolve my technical issue.,33,Pending
+1382,2024-07-28,Wireless Earbuds,Middle East,126.58,4,506.32,"Excellent product, setup was very intuitive.",16,Pending
+1346,2024-07-28,Smart Speaker,Middle East,62.91,4,251.64,"Excellent product, setup was very intuitive.",89,Completed
+1491,2024-07-29,Smart Speaker,North America,96.91,2,193.82,Customer support was too slow to resolve my technical issue.,28,Cancelled
+1045,2024-07-30,Wireless Earbuds,Europe,112.26,3,336.78,"The interface is smooth, but I experience occasional connectivity issues.",32,Cancelled
+1977,2024-07-31,Robot Vacuum,Asia Pacific,512.23,4,2048.92,"Excellent product, setup was very intuitive.",18,Completed
+1959,2024-07-31,Robot Vacuum,North America,307.59,4,1230.36,"The interface is smooth, but I experience occasional connectivity issues.",22,Cancelled
+1008,2024-08-01,Smart Speaker,North America,127.41,5,637.05,"The interface is smooth, but I experience occasional connectivity issues.",59,Pending
+1485,2024-08-01,VR Headset,Middle East,715.95,3,2147.85,Highly recommended! The integration with other devices is seamless.,13,Completed
+1370,2024-08-02,Smart Speaker,Middle East,114.53,2,229.06,"Battery life is below expectations, considering a return.",62,Pending
+1514,2024-08-02,Smart Speaker,North America,62.74,1,62.74,"The interface is smooth, but I experience occasional connectivity issues.",34,Completed
+1046,2024-08-03,Smart Watch,North America,136.85,1,136.85,Customer support was too slow to resolve my technical issue.,45,Cancelled
+1119,2024-08-03,VR Headset,North America,523.57,1,523.57,Highly recommended! The integration with other devices is seamless.,59,Cancelled
+1923,2024-08-03,Wireless Earbuds,Latin America,99.93,3,299.79,"Excellent product, setup was very intuitive.",68,Pending
+1117,2024-08-03,Smart Speaker,North America,131.47,5,657.35,Customer support was too slow to resolve my technical issue.,19,Pending
+1086,2024-08-04,Smart Watch,Latin America,195.95,4,783.8,Customer support was too slow to resolve my technical issue.,5,Cancelled
+1770,2024-08-04,Robot Vacuum,Middle East,391.41,4,1565.64,Highly recommended! The integration with other devices is seamless.,4,Cancelled
+1073,2024-08-04,Robot Vacuum,Asia Pacific,336.54,3,1009.62,"Battery life is below expectations, considering a return.",73,Cancelled
+1941,2024-08-05,Smart Watch,Latin America,120.23,5,601.15,"Build quality feels premium, but the mobile app needs an update.",8,Pending
+1212,2024-08-05,Wireless Earbuds,Europe,82.19,5,410.95,Shipping was fast but the packaging arrived slightly damaged.,9,Completed
+1848,2024-08-06,Smart Speaker,North America,72.49,2,144.98,Best value for money in this category.,4,Completed
+1196,2024-08-07,Smart Speaker,Europe,109.65,5,548.25,Best value for money in this category.,19,Completed
+1817,2024-08-08,Smart Speaker,Europe,125.27,2,250.54,Shipping was fast but the packaging arrived slightly damaged.,2,Completed
+1273,2024-08-09,Robot Vacuum,Europe,529.25,5,2646.25,Highly recommended! The integration with other devices is seamless.,34,Cancelled
+1545,2024-08-09,Wireless Earbuds,Asia Pacific,163.61,2,327.22,Best value for money in this category.,76,Pending
+1686,2024-08-11,Robot Vacuum,Middle East,522.86,1,522.86,"Excellent product, setup was very intuitive.",72,Completed
+1023,2024-08-12,Robot Vacuum,North America,306.8,3,920.4,"Battery life is below expectations, considering a return.",1,Completed
+1322,2024-08-12,Smart Watch,North America,120.3,5,601.5,Customer support was too slow to resolve my technical issue.,19,Cancelled
+1889,2024-08-12,VR Headset,North America,716.03,2,1432.06,Customer support was too slow to resolve my technical issue.,62,Completed
+1608,2024-08-13,Robot Vacuum,Europe,368.61,3,1105.83,"Excellent product, setup was very intuitive.",83,Cancelled
+1265,2024-08-13,Robot Vacuum,Europe,302.84,3,908.52,"Build quality feels premium, but the mobile app needs an update.",78,Cancelled
+1332,2024-08-13,Robot Vacuum,Asia Pacific,552.86,1,552.86,Best value for money in this category.,13,Completed
+1979,2024-08-14,Smart Speaker,Europe,58.83,4,235.32,Best value for money in this category.,38,Pending
+1962,2024-08-14,VR Headset,Asia Pacific,670.81,3,2012.43,Shipping was fast but the packaging arrived slightly damaged.,83,Pending
+1928,2024-08-16,Wireless Earbuds,Middle East,142.99,5,714.95,Highly recommended! The integration with other devices is seamless.,87,Pending
+1829,2024-08-16,Smart Watch,Latin America,56.27,4,225.08,"The interface is smooth, but I experience occasional connectivity issues.",59,Completed
+1634,2024-08-17,Smart Speaker,Latin America,167.38,4,669.52,"Battery life is below expectations, considering a return.",26,Pending
+1271,2024-08-17,Smart Speaker,Latin America,177.38,5,886.9,Best value for money in this category.,98,Pending
+1323,2024-08-18,Smart Speaker,Asia Pacific,70.08,3,210.24,"The interface is smooth, but I experience occasional connectivity issues.",44,Cancelled
+1263,2024-08-18,Wireless Earbuds,Europe,65.28,3,195.84,Shipping was fast but the packaging arrived slightly damaged.,8,Pending
+1992,2024-08-18,Smart Watch,North America,117.96,5,589.8,Highly recommended! The integration with other devices is seamless.,48,Completed
+1700,2024-08-20,Smart Speaker,Asia Pacific,135.39,5,676.95,"Build quality feels premium, but the mobile app needs an update.",85,Completed
+1504,2024-08-22,Robot Vacuum,Europe,375.69,5,1878.45,"Build quality feels premium, but the mobile app needs an update.",65,Pending
+1660,2024-08-22,Robot Vacuum,Latin America,510.18,2,1020.36,Customer support was too slow to resolve my technical issue.,55,Completed
+1737,2024-08-22,Wireless Earbuds,Latin America,153.42,1,153.42,Customer support was too slow to resolve my technical issue.,20,Pending
+1807,2024-08-24,Robot Vacuum,Asia Pacific,452.57,2,905.14,"Excellent product, setup was very intuitive.",90,Cancelled
+1494,2024-08-24,VR Headset,Latin America,907.99,1,907.99,Shipping was fast but the packaging arrived slightly damaged.,84,Completed
+1566,2024-08-25,VR Headset,Middle East,517.82,4,2071.28,"Battery life is below expectations, considering a return.",72,Completed
+1205,2024-08-27,Smart Watch,Europe,81.64,5,408.2,"Excellent product, setup was very intuitive.",49,Cancelled
+1208,2024-08-28,Smart Speaker,Asia Pacific,76.65,2,153.3,"Elegant design, worth every penny.",65,Pending
+1499,2024-08-29,VR Headset,North America,505.94,4,2023.76,"Excellent product, setup was very intuitive.",21,Pending
+1788,2024-08-29,VR Headset,North America,633.41,5,3167.05,Shipping was fast but the packaging arrived slightly damaged.,29,Completed
+1775,2024-08-29,Robot Vacuum,Middle East,567.14,2,1134.28,Highly recommended! The integration with other devices is seamless.,87,Completed
+1328,2024-08-30,Smart Speaker,Europe,162.31,1,162.31,Highly recommended! The integration with other devices is seamless.,26,Cancelled
+1618,2024-08-30,Wireless Earbuds,Asia Pacific,163.19,5,815.95,"The interface is smooth, but I experience occasional connectivity issues.",8,Cancelled
+1702,2024-08-31,Robot Vacuum,Asia Pacific,416.82,5,2084.1,"Battery life is below expectations, considering a return.",46,Pending
+1194,2024-09-01,Smart Speaker,Middle East,115.01,2,230.02,"Battery life is below expectations, considering a return.",84,Pending
+1758,2024-09-02,Smart Speaker,Latin America,103.88,5,519.4,"Battery life is below expectations, considering a return.",69,Completed
+1077,2024-09-03,VR Headset,North America,740.61,3,2221.83,"Elegant design, worth every penny.",44,Pending
+1915,2024-09-03,Robot Vacuum,Asia Pacific,314.27,4,1257.08,"Excellent product, setup was very intuitive.",62,Completed
+1189,2024-09-06,VR Headset,Europe,556.68,4,2226.72,Highly recommended! The integration with other devices is seamless.,83,Cancelled
+1497,2024-09-06,VR Headset,North America,633.93,4,2535.72,"Build quality feels premium, but the mobile app needs an update.",30,Pending
+1839,2024-09-06,VR Headset,Latin America,906.13,5,4530.65,"Build quality feels premium, but the mobile app needs an update.",62,Pending
+1500,2024-09-07,Smart Watch,Asia Pacific,192.2,5,961.0,"Battery life is below expectations, considering a return.",33,Completed
+1825,2024-09-08,Smart Speaker,Asia Pacific,50.88,4,203.52,"The interface is smooth, but I experience occasional connectivity issues.",29,Cancelled
+1864,2024-09-08,Wireless Earbuds,Latin America,67.58,4,270.32,Highly recommended! The integration with other devices is seamless.,14,Pending
+1957,2024-09-08,Wireless Earbuds,Middle East,188.41,1,188.41,Shipping was fast but the packaging arrived slightly damaged.,43,Completed
+1989,2024-09-09,VR Headset,North America,580.32,2,1160.64,Customer support was too slow to resolve my technical issue.,11,Pending
+1349,2024-09-12,VR Headset,Middle East,683.36,3,2050.08,Highly recommended! The integration with other devices is seamless.,90,Cancelled
+1654,2024-09-13,Wireless Earbuds,North America,51.43,2,102.86,"Excellent product, setup was very intuitive.",87,Completed
+1367,2024-09-14,Smart Speaker,Middle East,187.8,2,375.6,"Battery life is below expectations, considering a return.",92,Cancelled
+1996,2024-09-14,Smart Speaker,Asia Pacific,184.19,3,552.57,"Build quality feels premium, but the mobile app needs an update.",13,Completed
+1011,2024-09-14,Smart Speaker,Middle East,126.78,3,380.34,Best value for money in this category.,25,Pending
+1684,2024-09-14,VR Headset,Latin America,955.07,4,3820.28,Customer support was too slow to resolve my technical issue.,54,Completed
+1147,2024-09-16,Smart Watch,Middle East,127.3,1,127.3,"Battery life is below expectations, considering a return.",40,Completed
+1134,2024-09-18,Smart Speaker,Asia Pacific,120.57,2,241.14,"Build quality feels premium, but the mobile app needs an update.",85,Pending
+1394,2024-09-19,VR Headset,Latin America,762.25,5,3811.25,"Build quality feels premium, but the mobile app needs an update.",31,Cancelled
+1576,2024-09-19,Wireless Earbuds,Latin America,195.77,4,783.08,"Build quality feels premium, but the mobile app needs an update.",79,Pending
+1927,2024-09-20,Wireless Earbuds,Asia Pacific,161.13,2,322.26,"Elegant design, worth every penny.",68,Cancelled
+1297,2024-09-23,Smart Watch,North America,136.05,3,408.15,Shipping was fast but the packaging arrived slightly damaged.,6,Pending
+1991,2024-09-24,Smart Speaker,North America,83.59,2,167.18,"Elegant design, worth every penny.",52,Cancelled
+1114,2024-09-25,Wireless Earbuds,Middle East,156.27,4,625.08,"Build quality feels premium, but the mobile app needs an update.",65,Pending
+1730,2024-09-26,VR Headset,Europe,541.61,1,541.61,Best value for money in this category.,96,Completed
+1314,2024-09-28,Smart Watch,Europe,132.11,2,264.22,"Battery life is below expectations, considering a return.",50,Completed
+1947,2024-09-28,VR Headset,Middle East,714.68,5,3573.4,"Excellent product, setup was very intuitive.",51,Completed
+1818,2024-09-29,Robot Vacuum,North America,395.3,1,395.3,Shipping was fast but the packaging arrived slightly damaged.,53,Pending
+1667,2024-09-30,VR Headset,Latin America,578.51,5,2892.55,Shipping was fast but the packaging arrived slightly damaged.,100,Cancelled
+1024,2024-10-01,Smart Speaker,Latin America,117.73,5,588.65,Best value for money in this category.,76,Pending
+1794,2024-10-03,Robot Vacuum,Asia Pacific,335.19,1,335.19,"Excellent product, setup was very intuitive.",36,Cancelled
+1726,2024-10-05,VR Headset,Latin America,614.5,4,2458.0,Highly recommended! The integration with other devices is seamless.,30,Pending
+1162,2024-10-06,VR Headset,Asia Pacific,694.33,1,694.33,"The interface is smooth, but I experience occasional connectivity issues.",14,Cancelled
+1480,2024-10-07,Smart Speaker,Middle East,143.13,1,143.13,"Battery life is below expectations, considering a return.",10,Pending
+1005,2024-10-08,VR Headset,Asia Pacific,704.89,2,1409.78,Highly recommended! The integration with other devices is seamless.,57,Cancelled
+1192,2024-10-08,Robot Vacuum,Middle East,580.89,5,2904.45,Shipping was fast but the packaging arrived slightly damaged.,18,Cancelled
+1646,2024-10-09,Smart Watch,Europe,98.51,4,394.04,Shipping was fast but the packaging arrived slightly damaged.,58,Pending
+1309,2024-10-11,VR Headset,Asia Pacific,988.08,2,1976.16,Best value for money in this category.,61,Pending
+1527,2024-10-11,Wireless Earbuds,Latin America,103.14,4,412.56,"Excellent product, setup was very intuitive.",79,Pending
+1894,2024-10-11,Smart Speaker,Latin America,99.56,2,199.12,"Excellent product, setup was very intuitive.",48,Completed
+1948,2024-10-13,VR Headset,Asia Pacific,588.66,1,588.66,"The interface is smooth, but I experience occasional connectivity issues.",87,Completed
+1741,2024-10-14,Wireless Earbuds,Latin America,197.58,4,790.32,"Build quality feels premium, but the mobile app needs an update.",49,Cancelled
+1266,2024-10-14,VR Headset,Middle East,776.54,5,3882.7,Shipping was fast but the packaging arrived slightly damaged.,81,Pending
+1251,2024-10-14,Smart Speaker,North America,186.21,1,186.21,Best value for money in this category.,36,Cancelled
+1095,2024-10-14,Smart Speaker,Middle East,150.18,2,300.36,"Battery life is below expectations, considering a return.",18,Cancelled
+1144,2024-10-17,Wireless Earbuds,Latin America,179.92,3,539.76,Shipping was fast but the packaging arrived slightly damaged.,81,Pending
+1392,2024-10-18,Wireless Earbuds,Latin America,53.81,2,107.62,"Elegant design, worth every penny.",88,Cancelled
+1785,2024-10-18,Robot Vacuum,Middle East,351.51,3,1054.53,Customer support was too slow to resolve my technical issue.,28,Completed
+1127,2024-10-18,Smart Watch,Asia Pacific,62.98,1,62.98,"Excellent product, setup was very intuitive.",84,Pending
+1518,2024-10-18,Robot Vacuum,Asia Pacific,574.98,3,1724.94,Customer support was too slow to resolve my technical issue.,76,Pending
+1907,2024-10-19,Smart Watch,Europe,142.55,5,712.75,"Battery life is below expectations, considering a return.",98,Completed
+1958,2024-10-19,Smart Watch,Middle East,99.66,5,498.3,Best value for money in this category.,69,Pending
+1211,2024-10-19,VR Headset,Middle East,971.75,5,4858.75,"The interface is smooth, but I experience occasional connectivity issues.",29,Pending
+1079,2024-10-19,Robot Vacuum,North America,322.61,4,1290.44,"Battery life is below expectations, considering a return.",10,Completed
+1200,2024-10-20,Robot Vacuum,Latin America,399.95,2,799.9,"Build quality feels premium, but the mobile app needs an update.",46,Pending
+1748,2024-10-21,Smart Watch,Latin America,151.23,3,453.69,Shipping was fast but the packaging arrived slightly damaged.,75,Pending
+1847,2024-10-21,VR Headset,Asia Pacific,629.82,4,2519.28,"Excellent product, setup was very intuitive.",35,Cancelled
+1327,2024-10-21,Smart Watch,Middle East,118.73,1,118.73,Best value for money in this category.,55,Pending
+1391,2024-10-21,VR Headset,Asia Pacific,712.64,4,2850.56,"Excellent product, setup was very intuitive.",26,Cancelled
+1704,2024-10-22,Robot Vacuum,Asia Pacific,448.69,5,2243.45,Customer support was too slow to resolve my technical issue.,32,Cancelled
+1778,2024-10-22,Smart Watch,Asia Pacific,175.32,2,350.64,Shipping was fast but the packaging arrived slightly damaged.,23,Completed
+1696,2024-10-23,Robot Vacuum,Latin America,343.94,3,1031.82,"Battery life is below expectations, considering a return.",28,Cancelled
+1509,2024-10-23,Smart Speaker,North America,69.07,4,276.28,Best value for money in this category.,50,Cancelled
+1329,2024-10-24,Smart Watch,North America,91.93,1,91.93,"Battery life is below expectations, considering a return.",62,Completed
+1712,2024-10-25,Smart Watch,Europe,126.83,3,380.49,Highly recommended! The integration with other devices is seamless.,70,Cancelled
+1519,2024-10-26,Smart Speaker,Middle East,119.47,2,238.94,Best value for money in this category.,95,Completed
+1415,2024-10-26,Smart Speaker,Asia Pacific,77.74,5,388.7,Best value for money in this category.,31,Pending
+1065,2024-10-27,Smart Watch,Asia Pacific,136.88,4,547.52,"Battery life is below expectations, considering a return.",18,Completed
+1145,2024-10-27,Smart Speaker,Asia Pacific,173.86,2,347.72,Highly recommended! The integration with other devices is seamless.,12,Pending
+1426,2024-10-27,Robot Vacuum,Middle East,344.89,3,1034.67,"Elegant design, worth every penny.",1,Completed
+1121,2024-10-28,Smart Speaker,Asia Pacific,127.48,5,637.4,"Build quality feels premium, but the mobile app needs an update.",53,Completed
+1481,2024-10-29,Smart Watch,Latin America,95.05,2,190.1,"The interface is smooth, but I experience occasional connectivity issues.",4,Cancelled
+1745,2024-10-29,Smart Watch,Middle East,77.38,3,232.14,"Build quality feels premium, but the mobile app needs an update.",78,Completed
+1383,2024-10-29,Wireless Earbuds,Asia Pacific,174.32,2,348.64,"Elegant design, worth every penny.",14,Pending
+1685,2024-10-30,Wireless Earbuds,North America,190.55,1,190.55,"Build quality feels premium, but the mobile app needs an update.",55,Cancelled
+1319,2024-11-02,Robot Vacuum,Asia Pacific,311.95,2,623.9,"Battery life is below expectations, considering a return.",17,Pending
+1732,2024-11-03,Wireless Earbuds,North America,105.6,1,105.6,Customer support was too slow to resolve my technical issue.,92,Cancelled
+1056,2024-11-04,Smart Watch,Europe,112.64,5,563.2,Best value for money in this category.,41,Cancelled
+1237,2024-11-05,Wireless Earbuds,Middle East,81.99,5,409.95,Customer support was too slow to resolve my technical issue.,36,Pending
+1666,2024-11-05,Wireless Earbuds,Middle East,147.86,2,295.72,"Build quality feels premium, but the mobile app needs an update.",70,Pending
+1551,2024-11-06,Robot Vacuum,Latin America,399.73,1,399.73,Customer support was too slow to resolve my technical issue.,64,Completed
+1085,2024-11-07,Robot Vacuum,Middle East,354.93,1,354.93,Customer support was too slow to resolve my technical issue.,82,Pending
+1459,2024-11-09,Wireless Earbuds,Latin America,150.54,1,150.54,Highly recommended! The integration with other devices is seamless.,87,Pending
+1820,2024-11-10,Smart Watch,Middle East,130.61,2,261.22,"Battery life is below expectations, considering a return.",75,Completed
+1975,2024-11-11,VR Headset,Europe,911.19,5,4555.95,Best value for money in this category.,35,Completed
+1100,2024-11-11,Smart Watch,Europe,162.45,3,487.35,"The interface is smooth, but I experience occasional connectivity issues.",88,Completed
+1842,2024-11-11,Wireless Earbuds,Europe,173.31,2,346.62,Shipping was fast but the packaging arrived slightly damaged.,63,Completed
+1094,2024-11-13,Robot Vacuum,Middle East,355.96,5,1779.8,Customer support was too slow to resolve my technical issue.,60,Completed
+1468,2024-11-14,Robot Vacuum,North America,344.41,2,688.82,"The interface is smooth, but I experience occasional connectivity issues.",65,Pending
+1879,2024-11-14,Smart Watch,Europe,189.42,5,947.1,"Build quality feels premium, but the mobile app needs an update.",17,Completed
+1118,2024-11-15,Smart Watch,North America,122.8,3,368.4,Customer support was too slow to resolve my technical issue.,3,Cancelled
+1461,2024-11-18,Smart Speaker,North America,131.72,3,395.16,"Build quality feels premium, but the mobile app needs an update.",94,Pending
+1435,2024-11-18,Robot Vacuum,Europe,479.36,1,479.36,"Excellent product, setup was very intuitive.",29,Pending
+1693,2024-11-18,Smart Watch,Asia Pacific,77.33,1,77.33,"Excellent product, setup was very intuitive.",78,Pending
+1694,2024-11-18,Wireless Earbuds,Europe,71.52,3,214.56,"Battery life is below expectations, considering a return.",16,Cancelled
+1653,2024-11-20,Robot Vacuum,Latin America,525.72,5,2628.6,"Battery life is below expectations, considering a return.",94,Pending
+1632,2024-11-21,VR Headset,Latin America,666.88,3,2000.64,"Build quality feels premium, but the mobile app needs an update.",22,Completed
+1445,2024-11-22,Smart Watch,North America,71.37,3,214.11,Shipping was fast but the packaging arrived slightly damaged.,84,Pending
+1089,2024-11-22,Robot Vacuum,North America,577.18,5,2885.9,Highly recommended! The integration with other devices is seamless.,39,Pending
+1088,2024-11-23,Smart Watch,North America,176.26,3,528.78,"Excellent product, setup was very intuitive.",47,Completed
+1533,2024-11-23,Smart Speaker,Asia Pacific,53.91,4,215.64,Customer support was too slow to resolve my technical issue.,47,Cancelled
+1150,2024-11-24,Smart Watch,Latin America,111.12,5,555.6,Best value for money in this category.,55,Pending
+1768,2024-11-24,Wireless Earbuds,Asia Pacific,153.0,2,306.0,"Elegant design, worth every penny.",44,Pending
+1111,2024-11-24,Wireless Earbuds,Asia Pacific,109.08,4,436.32,"The interface is smooth, but I experience occasional connectivity issues.",22,Cancelled
+1651,2024-11-25,Smart Speaker,Latin America,92.45,2,184.9,"The interface is smooth, but I experience occasional connectivity issues.",39,Completed
+1226,2024-11-25,Smart Watch,Asia Pacific,86.64,1,86.64,Shipping was fast but the packaging arrived slightly damaged.,61,Cancelled
+1236,2024-11-25,Robot Vacuum,Asia Pacific,510.55,3,1531.65,Shipping was fast but the packaging arrived slightly damaged.,94,Completed
+1476,2024-11-28,Smart Speaker,Europe,128.99,4,515.96,"Battery life is below expectations, considering a return.",10,Cancelled
+1754,2024-11-28,Wireless Earbuds,Europe,142.43,2,284.86,Customer support was too slow to resolve my technical issue.,25,Cancelled
+1929,2024-11-29,Smart Speaker,Asia Pacific,159.64,2,319.28,"The interface is smooth, but I experience occasional connectivity issues.",47,Completed
+1890,2024-11-29,Smart Watch,Latin America,98.91,4,395.64,Shipping was fast but the packaging arrived slightly damaged.,42,Pending
+1609,2024-12-01,Smart Watch,Europe,169.49,3,508.47,"Battery life is below expectations, considering a return.",70,Pending
+1624,2024-12-02,VR Headset,Middle East,908.48,2,1816.96,"The interface is smooth, but I experience occasional connectivity issues.",0,Cancelled
+1410,2024-12-05,Wireless Earbuds,North America,172.8,3,518.4,"Excellent product, setup was very intuitive.",10,Completed
+1482,2024-12-06,Robot Vacuum,Europe,535.15,5,2675.75,"Build quality feels premium, but the mobile app needs an update.",32,Cancelled
+1335,2024-12-09,Smart Speaker,North America,120.3,2,240.6,"Excellent product, setup was very intuitive.",35,Cancelled
+1525,2024-12-09,Smart Speaker,Middle East,123.2,4,492.8,Customer support was too slow to resolve my technical issue.,71,Cancelled
+1277,2024-12-10,Smart Speaker,Latin America,118.72,4,474.88,"The interface is smooth, but I experience occasional connectivity issues.",51,Completed
+1161,2024-12-10,Smart Speaker,Latin America,66.8,2,133.6,Best value for money in this category.,35,Pending
+1619,2024-12-10,VR Headset,Europe,784.86,1,784.86,Best value for money in this category.,74,Completed
+1318,2024-12-11,Wireless Earbuds,Asia Pacific,64.1,5,320.5,"The interface is smooth, but I experience occasional connectivity issues.",8,Cancelled
+1416,2024-12-11,Smart Watch,North America,119.13,1,119.13,Customer support was too slow to resolve my technical issue.,19,Pending
+1774,2024-12-12,Smart Speaker,Latin America,116.78,4,467.12,"Excellent product, setup was very intuitive.",23,Pending
+1617,2024-12-12,Robot Vacuum,Middle East,520.39,3,1561.17,Shipping was fast but the packaging arrived slightly damaged.,90,Pending
+1164,2024-12-12,Smart Speaker,North America,63.83,4,255.32,Customer support was too slow to resolve my technical issue.,72,Cancelled
+1673,2024-12-15,Wireless Earbuds,Latin America,89.9,2,179.8,"Excellent product, setup was very intuitive.",13,Pending
+1456,2024-12-16,Robot Vacuum,Europe,522.54,3,1567.62,"Battery life is below expectations, considering a return.",57,Completed
+1815,2024-12-17,Wireless Earbuds,Latin America,55.92,5,279.6,"Excellent product, setup was very intuitive.",40,Completed
+1713,2024-12-17,VR Headset,Middle East,720.55,1,720.55,"Build quality feels premium, but the mobile app needs an update.",40,Completed
+1397,2024-12-18,Wireless Earbuds,Latin America,54.09,3,162.27,"Battery life is below expectations, considering a return.",49,Pending
+1585,2024-12-18,Smart Speaker,Europe,91.47,4,365.88,Highly recommended! The integration with other devices is seamless.,41,Pending
+1241,2024-12-19,Smart Watch,North America,122.18,2,244.36,"Build quality feels premium, but the mobile app needs an update.",80,Completed
+1239,2024-12-19,Robot Vacuum,Europe,438.24,4,1752.96,"The interface is smooth, but I experience occasional connectivity issues.",51,Completed
+1524,2024-12-19,Smart Watch,Middle East,186.69,1,186.69,"Excellent product, setup was very intuitive.",60,Cancelled
+1761,2024-12-19,Smart Watch,Asia Pacific,119.49,1,119.49,"Build quality feels premium, but the mobile app needs an update.",90,Cancelled
+1943,2024-12-20,Smart Watch,Middle East,94.32,4,377.28,"Build quality feels premium, but the mobile app needs an update.",78,Completed
+1849,2024-12-20,Wireless Earbuds,Asia Pacific,90.74,2,181.48,"Elegant design, worth every penny.",89,Completed
+1062,2024-12-20,Smart Watch,Latin America,111.15,1,111.15,Highly recommended! The integration with other devices is seamless.,88,Completed
+1655,2024-12-21,Smart Watch,Latin America,121.73,2,243.46,"Elegant design, worth every penny.",90,Cancelled
+1091,2024-12-21,Smart Speaker,Latin America,67.36,1,67.36,"Build quality feels premium, but the mobile app needs an update.",59,Pending
+1635,2024-12-21,Smart Speaker,Europe,102.45,5,512.25,"The interface is smooth, but I experience occasional connectivity issues.",20,Cancelled
+1588,2024-12-22,Robot Vacuum,North America,467.09,3,1401.27,"Build quality feels premium, but the mobile app needs an update.",49,Completed
+1375,2024-12-23,Smart Watch,Latin America,172.42,1,172.42,"Build quality feels premium, but the mobile app needs an update.",33,Completed
+1412,2024-12-23,Smart Speaker,Asia Pacific,157.02,1,157.02,Highly recommended! The integration with other devices is seamless.,18,Cancelled
+1066,2024-12-23,VR Headset,Europe,833.02,4,3332.08,Highly recommended! The integration with other devices is seamless.,51,Pending
+1275,2024-12-24,Smart Speaker,Asia Pacific,55.23,4,220.92,"The interface is smooth, but I experience occasional connectivity issues.",51,Pending
+1230,2024-12-24,Wireless Earbuds,Asia Pacific,71.9,1,71.9,"Excellent product, setup was very intuitive.",48,Completed
+1477,2024-12-25,Smart Watch,North America,136.14,4,544.56,"Build quality feels premium, but the mobile app needs an update.",80,Cancelled
+1799,2024-12-26,Smart Watch,North America,151.32,5,756.6,"Battery life is below expectations, considering a return.",100,Pending
+1493,2024-12-27,VR Headset,Latin America,984.55,4,3938.2,Highly recommended! The integration with other devices is seamless.,33,Pending
+1384,2024-12-28,Robot Vacuum,Latin America,575.71,1,575.71,"Elegant design, worth every penny.",98,Pending
+1990,2024-12-29,Smart Watch,North America,147.34,3,442.02,"Battery life is below expectations, considering a return.",18,Cancelled
+1068,2024-12-30,Smart Speaker,Latin America,132.12,5,660.6,"Battery life is below expectations, considering a return.",27,Pending
+1409,2024-12-31,Wireless Earbuds,Europe,166.16,5,830.8,Best value for money in this category.,22,Pending
+1925,2024-12-31,Smart Speaker,Asia Pacific,91.18,4,364.72,Best value for money in this category.,3,Cancelled
+1015,2025-01-01,Robot Vacuum,North America,529.57,5,2647.85,Customer support was too slow to resolve my technical issue.,72,Cancelled
+1689,2025-01-02,Smart Speaker,Middle East,82.31,3,246.93,Customer support was too slow to resolve my technical issue.,38,Cancelled
+1313,2025-01-04,Smart Watch,North America,51.77,2,103.54,"Excellent product, setup was very intuitive.",83,Completed
+1222,2025-01-06,Wireless Earbuds,Latin America,61.84,3,185.52,Highly recommended! The integration with other devices is seamless.,79,Pending
+1288,2025-01-06,Smart Speaker,Middle East,95.35,4,381.4,"Elegant design, worth every penny.",45,Cancelled
+1896,2025-01-07,Wireless Earbuds,Latin America,163.75,1,163.75,Customer support was too slow to resolve my technical issue.,53,Cancelled
+1784,2025-01-07,VR Headset,Latin America,736.42,3,2209.26,Customer support was too slow to resolve my technical issue.,6,Cancelled
+1457,2025-01-10,Wireless Earbuds,Latin America,113.22,3,339.66,"The interface is smooth, but I experience occasional connectivity issues.",35,Pending
+1014,2025-01-12,VR Headset,Latin America,786.11,1,786.11,Customer support was too slow to resolve my technical issue.,18,Cancelled
+1589,2025-01-12,Smart Speaker,Europe,170.83,3,512.49,"The interface is smooth, but I experience occasional connectivity issues.",49,Completed
+1126,2025-01-13,VR Headset,Asia Pacific,555.51,2,1111.02,"Elegant design, worth every penny.",73,Pending
+1195,2025-01-13,Robot Vacuum,Europe,358.14,3,1074.42,"Build quality feels premium, but the mobile app needs an update.",61,Pending
+1935,2025-01-13,Robot Vacuum,Middle East,408.34,1,408.34,Shipping was fast but the packaging arrived slightly damaged.,84,Cancelled
+1575,2025-01-14,Smart Speaker,Asia Pacific,187.1,5,935.5,Customer support was too slow to resolve my technical issue.,76,Cancelled
+1178,2025-01-14,Smart Watch,Latin America,171.69,2,343.38,Best value for money in this category.,86,Cancelled
+1218,2025-01-19,Robot Vacuum,Asia Pacific,551.62,1,551.62,Highly recommended! The integration with other devices is seamless.,50,Cancelled
+1317,2025-01-19,Robot Vacuum,Middle East,364.12,1,364.12,"Battery life is below expectations, considering a return.",69,Completed
+1270,2025-01-20,Robot Vacuum,Latin America,411.87,5,2059.35,"Excellent product, setup was very intuitive.",96,Pending
+1835,2025-01-20,VR Headset,Latin America,839.08,5,4195.4,Best value for money in this category.,11,Completed
+1245,2025-01-21,Wireless Earbuds,North America,159.03,3,477.09,Best value for money in this category.,45,Completed
+1955,2025-01-22,Smart Watch,Asia Pacific,121.69,1,121.69,Shipping was fast but the packaging arrived slightly damaged.,34,Completed
+1777,2025-01-23,Wireless Earbuds,Europe,157.41,4,629.64,"Elegant design, worth every penny.",22,Cancelled
+1055,2025-01-23,VR Headset,North America,681.4,1,681.4,"Build quality feels premium, but the mobile app needs an update.",96,Completed
+1934,2025-01-24,Smart Watch,Europe,74.06,2,148.12,Best value for money in this category.,22,Completed
+1832,2025-01-24,Smart Watch,Asia Pacific,114.09,4,456.36,"Elegant design, worth every penny.",79,Completed
+1912,2025-01-24,VR Headset,Latin America,856.6,1,856.6,Customer support was too slow to resolve my technical issue.,32,Completed
+1350,2025-01-24,VR Headset,Latin America,911.59,1,911.59,"Build quality feels premium, but the mobile app needs an update.",97,Completed
+1303,2025-01-25,Robot Vacuum,Europe,512.9,4,2051.6,"The interface is smooth, but I experience occasional connectivity issues.",33,Cancelled
+1373,2025-01-25,Smart Watch,Latin America,189.42,3,568.26,Customer support was too slow to resolve my technical issue.,32,Cancelled
+1122,2025-01-25,VR Headset,Latin America,566.98,1,566.98,Best value for money in this category.,78,Completed
+1216,2025-01-26,Smart Speaker,Asia Pacific,194.59,2,389.18,Highly recommended! The integration with other devices is seamless.,20,Completed
+1395,2025-01-27,Smart Speaker,Europe,115.33,5,576.65,Highly recommended! The integration with other devices is seamless.,21,Completed
+1530,2025-01-27,Robot Vacuum,North America,482.69,1,482.69,Highly recommended! The integration with other devices is seamless.,47,Cancelled
+1863,2025-01-27,Robot Vacuum,North America,502.13,2,1004.26,Shipping was fast but the packaging arrived slightly damaged.,19,Cancelled
+1780,2025-01-27,VR Headset,Asia Pacific,888.49,5,4442.45,"Battery life is below expectations, considering a return.",95,Pending
+1544,2025-01-28,Smart Speaker,Latin America,87.42,4,349.68,"The interface is smooth, but I experience occasional connectivity issues.",9,Completed
+1442,2025-01-30,Smart Speaker,Latin America,51.65,5,258.25,Customer support was too slow to resolve my technical issue.,91,Pending
+1295,2025-01-30,VR Headset,Middle East,821.47,4,3285.88,Customer support was too slow to resolve my technical issue.,57,Cancelled
+1044,2025-01-30,Smart Speaker,Asia Pacific,128.54,4,514.16,"Build quality feels premium, but the mobile app needs an update.",62,Pending
+1703,2025-02-01,Smart Watch,Europe,62.27,1,62.27,"Elegant design, worth every penny.",2,Cancelled
+1342,2025-02-02,Wireless Earbuds,Asia Pacific,191.47,4,765.88,"The interface is smooth, but I experience occasional connectivity issues.",32,Pending
+1247,2025-02-02,VR Headset,Europe,792.26,3,2376.78,"Build quality feels premium, but the mobile app needs an update.",48,Pending
+1035,2025-02-02,VR Headset,Europe,936.96,5,4684.8,Shipping was fast but the packaging arrived slightly damaged.,48,Pending
+1874,2025-02-03,VR Headset,Latin America,795.81,4,3183.24,"Build quality feels premium, but the mobile app needs an update.",18,Cancelled
+1722,2025-02-03,Smart Watch,Europe,176.46,2,352.92,Highly recommended! The integration with other devices is seamless.,2,Cancelled
+1690,2025-02-05,Smart Watch,North America,189.24,4,756.96,"Excellent product, setup was very intuitive.",60,Cancelled
+1001,2025-02-05,VR Headset,Latin America,775.39,2,1550.78,Shipping was fast but the packaging arrived slightly damaged.,89,Cancelled
+1007,2025-02-05,Smart Watch,North America,99.48,5,497.4,"Excellent product, setup was very intuitive.",50,Completed
+1960,2025-02-05,Robot Vacuum,Middle East,471.64,1,471.64,Shipping was fast but the packaging arrived slightly damaged.,22,Pending
+1345,2025-02-05,Robot Vacuum,Latin America,539.78,2,1079.56,"Build quality feels premium, but the mobile app needs an update.",86,Completed
+1139,2025-02-06,Smart Speaker,North America,195.17,1,195.17,Best value for money in this category.,13,Completed
+1268,2025-02-06,Robot Vacuum,Latin America,422.84,4,1691.36,Shipping was fast but the packaging arrived slightly damaged.,1,Completed
+1615,2025-02-07,Smart Watch,Middle East,191.19,1,191.19,Customer support was too slow to resolve my technical issue.,26,Pending
+1630,2025-02-09,Wireless Earbuds,Europe,100.2,3,300.6,Customer support was too slow to resolve my technical issue.,54,Cancelled
+1204,2025-02-10,Robot Vacuum,Asia Pacific,505.97,5,2529.85,Best value for money in this category.,92,Pending
+1176,2025-02-10,Wireless Earbuds,Europe,166.7,3,500.1,"Elegant design, worth every penny.",76,Pending
+1253,2025-02-12,VR Headset,Asia Pacific,664.72,1,664.72,"Excellent product, setup was very intuitive.",25,Cancelled
+1539,2025-02-13,Smart Watch,Latin America,160.75,3,482.25,Customer support was too slow to resolve my technical issue.,75,Pending
+1553,2025-02-13,Smart Speaker,Europe,93.92,1,93.92,Highly recommended! The integration with other devices is seamless.,42,Completed
+1489,2025-02-14,Wireless Earbuds,Asia Pacific,122.34,5,611.7,Customer support was too slow to resolve my technical issue.,56,Completed
+1520,2025-02-14,Smart Watch,Latin America,55.89,4,223.56,"Excellent product, setup was very intuitive.",15,Cancelled
+1013,2025-02-14,Robot Vacuum,Latin America,367.56,1,367.56,"Build quality feels premium, but the mobile app needs an update.",51,Completed
+1822,2025-02-14,Wireless Earbuds,Asia Pacific,93.38,1,93.38,Best value for money in this category.,13,Completed
+1909,2025-02-15,Smart Speaker,Latin America,92.89,4,371.56,"Excellent product, setup was very intuitive.",28,Pending
+1595,2025-02-16,Smart Watch,Latin America,85.39,4,341.56,Shipping was fast but the packaging arrived slightly damaged.,72,Pending
+1917,2025-02-16,Smart Watch,Latin America,69.87,4,279.48,Best value for money in this category.,70,Cancelled
+1994,2025-02-17,Wireless Earbuds,Europe,78.5,1,78.5,Shipping was fast but the packaging arrived slightly damaged.,78,Completed
+1304,2025-02-18,Robot Vacuum,North America,486.69,5,2433.45,Customer support was too slow to resolve my technical issue.,92,Pending
+1762,2025-02-18,Smart Speaker,North America,194.77,1,194.77,"Battery life is below expectations, considering a return.",82,Cancelled
+1146,2025-02-19,Wireless Earbuds,Europe,167.19,2,334.38,Customer support was too slow to resolve my technical issue.,74,Pending
+1184,2025-02-19,VR Headset,Latin America,914.77,4,3659.08,Customer support was too slow to resolve my technical issue.,27,Completed
+1143,2025-02-20,Robot Vacuum,Europe,597.42,4,2389.68,Customer support was too slow to resolve my technical issue.,62,Cancelled
+1479,2025-02-20,Smart Watch,Middle East,163.0,2,326.0,"Battery life is below expectations, considering a return.",11,Pending
+1080,2025-02-21,Robot Vacuum,Asia Pacific,322.33,4,1289.32,"The interface is smooth, but I experience occasional connectivity issues.",75,Pending
+1281,2025-02-21,Smart Speaker,Europe,139.19,3,417.57,"Battery life is below expectations, considering a return.",90,Pending
+1873,2025-02-21,Smart Speaker,Latin America,195.9,5,979.5,Best value for money in this category.,15,Pending
+1471,2025-02-23,Smart Speaker,Asia Pacific,106.99,5,534.95,"Elegant design, worth every penny.",78,Pending
+1605,2025-02-24,Robot Vacuum,North America,597.92,3,1793.76,Highly recommended! The integration with other devices is seamless.,33,Pending
+1278,2025-02-25,VR Headset,Middle East,880.93,5,4404.65,Shipping was fast but the packaging arrived slightly damaged.,98,Pending
+1625,2025-02-26,VR Headset,Middle East,635.32,4,2541.28,Shipping was fast but the packaging arrived slightly damaged.,35,Cancelled
+1300,2025-02-27,Robot Vacuum,Europe,502.21,5,2511.05,"Battery life is below expectations, considering a return.",84,Cancelled
+1559,2025-02-27,Smart Speaker,Middle East,58.99,2,117.98,"Excellent product, setup was very intuitive.",21,Cancelled
+1550,2025-03-01,Wireless Earbuds,Asia Pacific,77.52,1,77.52,"The interface is smooth, but I experience occasional connectivity issues.",100,Completed
+1039,2025-03-02,Robot Vacuum,Middle East,519.02,5,2595.1,Shipping was fast but the packaging arrived slightly damaged.,90,Pending
+1417,2025-03-02,Robot Vacuum,North America,588.17,2,1176.34,Best value for money in this category.,99,Cancelled
+1377,2025-03-03,Smart Watch,Latin America,94.56,4,378.24,Best value for money in this category.,87,Cancelled
+1224,2025-03-03,VR Headset,North America,829.11,5,4145.55,Customer support was too slow to resolve my technical issue.,2,Cancelled
+1803,2025-03-04,Smart Speaker,Latin America,166.15,2,332.3,"Build quality feels premium, but the mobile app needs an update.",79,Pending
+1720,2025-03-04,VR Headset,North America,568.43,1,568.43,Shipping was fast but the packaging arrived slightly damaged.,54,Cancelled
+1202,2025-03-04,VR Headset,Asia Pacific,868.24,1,868.24,"The interface is smooth, but I experience occasional connectivity issues.",72,Completed
+1953,2025-03-06,VR Headset,North America,928.01,2,1856.02,Customer support was too slow to resolve my technical issue.,68,Completed
+1425,2025-03-07,Wireless Earbuds,Europe,192.14,1,192.14,"Build quality feels premium, but the mobile app needs an update.",2,Completed
+1940,2025-03-09,Smart Speaker,North America,63.3,1,63.3,"Elegant design, worth every penny.",1,Pending
+1248,2025-03-09,VR Headset,North America,545.71,5,2728.55,Shipping was fast but the packaging arrived slightly damaged.,39,Cancelled
+1954,2025-03-11,Robot Vacuum,Europe,445.21,4,1780.84,"Elegant design, worth every penny.",81,Cancelled
+1043,2025-03-11,Smart Watch,Asia Pacific,81.23,3,243.69,"Excellent product, setup was very intuitive.",38,Completed
+1733,2025-03-12,Wireless Earbuds,North America,112.03,1,112.03,"Elegant design, worth every penny.",9,Completed
+1862,2025-03-13,Wireless Earbuds,Europe,50.95,3,152.85,"Excellent product, setup was very intuitive.",45,Completed
+1910,2025-03-13,Wireless Earbuds,Asia Pacific,109.05,2,218.1,"The interface is smooth, but I experience occasional connectivity issues.",84,Completed
+1542,2025-03-13,Robot Vacuum,Europe,376.95,5,1884.75,"Excellent product, setup was very intuitive.",85,Cancelled
+1997,2025-03-14,Smart Speaker,North America,81.09,4,324.36,Best value for money in this category.,50,Cancelled
+1048,2025-03-14,Smart Watch,Middle East,101.19,1,101.19,Customer support was too slow to resolve my technical issue.,11,Completed
+1082,2025-03-15,VR Headset,Europe,500.17,4,2000.68,"Elegant design, worth every penny.",62,Pending
+1316,2025-03-16,Wireless Earbuds,Europe,72.3,4,289.2,"The interface is smooth, but I experience occasional connectivity issues.",32,Completed
+1798,2025-03-16,Wireless Earbuds,Europe,130.08,5,650.4,"Build quality feels premium, but the mobile app needs an update.",9,Pending
+1483,2025-03-19,Smart Watch,Europe,154.25,4,617.0,"Build quality feels premium, but the mobile app needs an update.",20,Pending
+1136,2025-03-20,Robot Vacuum,Middle East,506.77,5,2533.85,"Build quality feels premium, but the mobile app needs an update.",83,Pending
+1287,2025-03-20,Robot Vacuum,Asia Pacific,423.47,1,423.47,Customer support was too slow to resolve my technical issue.,11,Cancelled
+1385,2025-03-21,Robot Vacuum,Middle East,366.22,5,1831.1,"Elegant design, worth every penny.",27,Cancelled
+1234,2025-03-21,Wireless Earbuds,Asia Pacific,71.42,4,285.68,"Excellent product, setup was very intuitive.",1,Cancelled
+1742,2025-03-23,VR Headset,Asia Pacific,768.26,5,3841.3,"Build quality feels premium, but the mobile app needs an update.",36,Completed
+1567,2025-03-23,Wireless Earbuds,Asia Pacific,193.08,2,386.16,Highly recommended! The integration with other devices is seamless.,88,Pending
+1565,2025-03-23,VR Headset,Middle East,958.53,2,1917.06,Highly recommended! The integration with other devices is seamless.,20,Pending
+1752,2025-03-25,Smart Speaker,Asia Pacific,92.71,5,463.55,"Battery life is below expectations, considering a return.",97,Completed
+1880,2025-03-26,Smart Speaker,Asia Pacific,110.98,4,443.92,"Battery life is below expectations, considering a return.",16,Cancelled
+1792,2025-03-27,Wireless Earbuds,Asia Pacific,122.53,3,367.59,Best value for money in this category.,8,Completed
+1451,2025-03-27,Wireless Earbuds,Asia Pacific,121.26,3,363.78,"Elegant design, worth every penny.",94,Completed
+1141,2025-03-30,Smart Speaker,Europe,177.07,5,885.35,"Battery life is below expectations, considering a return.",34,Completed
+1532,2025-03-30,Smart Watch,Middle East,187.11,5,935.55,"Battery life is below expectations, considering a return.",2,Pending
+1901,2025-03-31,Smart Speaker,Middle East,100.69,1,100.69,Highly recommended! The integration with other devices is seamless.,73,Cancelled
+1403,2025-04-01,Wireless Earbuds,Europe,193.54,2,387.08,"The interface is smooth, but I experience occasional connectivity issues.",78,Cancelled
+1756,2025-04-01,VR Headset,Latin America,679.15,3,2037.45,Customer support was too slow to resolve my technical issue.,74,Cancelled
+1333,2025-04-03,VR Headset,Latin America,565.14,1,565.14,Best value for money in this category.,80,Completed
+1279,2025-04-04,Wireless Earbuds,Latin America,66.88,3,200.64,"Build quality feels premium, but the mobile app needs an update.",88,Cancelled
+1072,2025-04-04,Robot Vacuum,North America,429.3,5,2146.5,"Excellent product, setup was very intuitive.",90,Completed
+1641,2025-04-05,Smart Watch,Latin America,116.56,2,233.12,"Build quality feels premium, but the mobile app needs an update.",86,Pending
+1365,2025-04-06,Smart Watch,Europe,119.27,2,238.54,Shipping was fast but the packaging arrived slightly damaged.,51,Completed
+1282,2025-04-07,Smart Watch,Europe,108.56,3,325.68,Customer support was too slow to resolve my technical issue.,79,Completed
+1678,2025-04-10,Robot Vacuum,Latin America,467.45,2,934.9,Customer support was too slow to resolve my technical issue.,83,Pending
+1198,2025-04-10,Smart Speaker,North America,70.76,4,283.04,Best value for money in this category.,69,Completed
+1022,2025-04-11,Smart Speaker,Latin America,147.34,1,147.34,"The interface is smooth, but I experience occasional connectivity issues.",7,Cancelled
+1261,2025-04-11,VR Headset,Latin America,765.05,1,765.05,"Build quality feels premium, but the mobile app needs an update.",46,Pending
+1591,2025-04-12,VR Headset,Europe,781.69,4,3126.76,Best value for money in this category.,6,Completed
+1310,2025-04-13,Smart Speaker,Europe,116.09,2,232.18,"Battery life is below expectations, considering a return.",38,Cancelled
+1010,2025-04-13,Robot Vacuum,Asia Pacific,465.6,4,1862.4,"Excellent product, setup was very intuitive.",25,Pending
+1354,2025-04-13,Smart Watch,Middle East,168.5,4,674.0,Shipping was fast but the packaging arrived slightly damaged.,96,Pending
+1857,2025-04-13,Smart Watch,Middle East,166.05,4,664.2,"Battery life is below expectations, considering a return.",95,Cancelled
+1223,2025-04-14,Smart Watch,Asia Pacific,101.91,5,509.55,Highly recommended! The integration with other devices is seamless.,92,Cancelled
+1860,2025-04-16,Wireless Earbuds,Middle East,79.7,1,79.7,"Excellent product, setup was very intuitive.",4,Cancelled
+1378,2025-04-17,Smart Speaker,Europe,68.18,2,136.36,Shipping was fast but the packaging arrived slightly damaged.,52,Cancelled
+1867,2025-04-17,Wireless Earbuds,Latin America,103.62,4,414.48,Highly recommended! The integration with other devices is seamless.,93,Pending
+1843,2025-04-19,Smart Speaker,North America,83.96,1,83.96,"Build quality feels premium, but the mobile app needs an update.",60,Cancelled
+1599,2025-04-21,Smart Watch,Middle East,65.07,2,130.14,"The interface is smooth, but I experience occasional connectivity issues.",95,Pending
+1090,2025-04-21,VR Headset,Asia Pacific,888.49,2,1776.98,"Excellent product, setup was very intuitive.",58,Completed
+1283,2025-04-21,VR Headset,Europe,611.18,5,3055.9,"Build quality feels premium, but the mobile app needs an update.",98,Pending
+1366,2025-04-22,Robot Vacuum,Europe,321.72,2,643.44,"The interface is smooth, but I experience occasional connectivity issues.",20,Pending
+1401,2025-04-22,Robot Vacuum,Latin America,508.92,3,1526.76,Best value for money in this category.,73,Completed
+1104,2025-04-23,Robot Vacuum,Asia Pacific,382.62,5,1913.1,Shipping was fast but the packaging arrived slightly damaged.,90,Completed
+1203,2025-04-23,VR Headset,Europe,602.97,1,602.97,Best value for money in this category.,100,Cancelled
+1359,2025-04-24,VR Headset,Latin America,989.28,3,2967.84,Customer support was too slow to resolve my technical issue.,78,Pending
+1213,2025-04-24,VR Headset,Asia Pacific,588.73,5,2943.65,Shipping was fast but the packaging arrived slightly damaged.,31,Completed
+1897,2025-04-24,Robot Vacuum,Asia Pacific,305.38,5,1526.9,"The interface is smooth, but I experience occasional connectivity issues.",32,Completed
+1603,2025-04-24,Robot Vacuum,Asia Pacific,308.95,3,926.85,"Excellent product, setup was very intuitive.",18,Pending
+1368,2025-04-24,VR Headset,Europe,820.49,1,820.49,"The interface is smooth, but I experience occasional connectivity issues.",80,Pending
+1092,2025-04-25,Smart Speaker,Asia Pacific,178.5,5,892.5,Customer support was too slow to resolve my technical issue.,66,Completed
+1131,2025-04-28,Smart Speaker,Asia Pacific,141.05,1,141.05,Customer support was too slow to resolve my technical issue.,17,Cancelled
+1285,2025-04-29,Smart Watch,Middle East,54.84,4,219.36,Highly recommended! The integration with other devices is seamless.,31,Cancelled
+1171,2025-04-29,Robot Vacuum,North America,325.09,1,325.09,Highly recommended! The integration with other devices is seamless.,50,Pending
+1470,2025-04-29,Smart Speaker,Europe,114.02,3,342.06,Shipping was fast but the packaging arrived slightly damaged.,15,Completed
+1259,2025-05-01,Smart Watch,Middle East,192.26,3,576.78,"Build quality feels premium, but the mobile app needs an update.",2,Completed
+1347,2025-05-01,VR Headset,North America,868.75,4,3475.0,"Build quality feels premium, but the mobile app needs an update.",90,Cancelled
+1274,2025-05-02,Smart Speaker,Latin America,119.26,3,357.78,Highly recommended! The integration with other devices is seamless.,11,Completed
+1512,2025-05-03,Smart Speaker,Middle East,146.06,5,730.3,Shipping was fast but the packaging arrived slightly damaged.,57,Pending
+1330,2025-05-03,VR Headset,Latin America,781.84,1,781.84,Highly recommended! The integration with other devices is seamless.,54,Pending
+1850,2025-05-05,VR Headset,Latin America,798.13,4,3192.52,"Battery life is below expectations, considering a return.",28,Pending
+1531,2025-05-05,Smart Speaker,Middle East,197.16,3,591.48,Best value for money in this category.,44,Cancelled
+1652,2025-05-06,VR Headset,North America,605.85,1,605.85,"Excellent product, setup was very intuitive.",81,Completed
+1110,2025-05-07,Wireless Earbuds,Europe,123.22,2,246.44,"Elegant design, worth every penny.",10,Completed
+1041,2025-05-07,Smart Watch,Europe,164.64,2,329.28,"The interface is smooth, but I experience occasional connectivity issues.",78,Pending
+1511,2025-05-07,Wireless Earbuds,Asia Pacific,198.14,2,396.28,"Elegant design, worth every penny.",73,Completed
+1870,2025-05-08,Robot Vacuum,Middle East,508.11,2,1016.22,"Build quality feels premium, but the mobile app needs an update.",10,Cancelled
+1012,2025-05-09,Robot Vacuum,Asia Pacific,527.7,4,2110.8,"Elegant design, worth every penny.",91,Completed
+1759,2025-05-09,Robot Vacuum,Asia Pacific,541.29,4,2165.16,Best value for money in this category.,68,Cancelled
+1740,2025-05-09,Robot Vacuum,Latin America,310.46,3,931.38,Customer support was too slow to resolve my technical issue.,73,Pending
+1560,2025-05-09,Robot Vacuum,Middle East,491.98,5,2459.9,"Battery life is below expectations, considering a return.",18,Cancelled
+1882,2025-05-11,VR Headset,Europe,728.79,2,1457.58,"Battery life is below expectations, considering a return.",38,Completed
+1973,2025-05-12,Smart Speaker,North America,145.46,2,290.92,"Excellent product, setup was very intuitive.",53,Pending
+1433,2025-05-12,Robot Vacuum,North America,488.59,1,488.59,Shipping was fast but the packaging arrived slightly damaged.,2,Cancelled
+1513,2025-05-13,VR Headset,Europe,777.87,2,1555.74,Shipping was fast but the packaging arrived slightly damaged.,76,Cancelled
+1932,2025-05-13,Wireless Earbuds,Asia Pacific,195.68,3,587.04,Highly recommended! The integration with other devices is seamless.,74,Pending
+1554,2025-05-13,Robot Vacuum,North America,516.52,3,1549.56,Shipping was fast but the packaging arrived slightly damaged.,25,Cancelled
+1675,2025-05-14,Robot Vacuum,Latin America,339.89,5,1699.45,"Battery life is below expectations, considering a return.",74,Completed
+1648,2025-05-14,Smart Speaker,North America,170.74,4,682.96,"Elegant design, worth every penny.",70,Cancelled
+1093,2025-05-15,Smart Watch,Europe,191.29,1,191.29,"Elegant design, worth every penny.",99,Pending
+1051,2025-05-16,Wireless Earbuds,North America,66.27,3,198.81,"Elegant design, worth every penny.",55,Pending
+1020,2025-05-18,Smart Speaker,Latin America,130.91,4,523.64,"Build quality feels premium, but the mobile app needs an update.",6,Completed
+1644,2025-05-18,Wireless Earbuds,Asia Pacific,152.4,2,304.8,Best value for money in this category.,25,Cancelled
+1878,2025-05-20,Smart Watch,North America,117.53,2,235.06,Customer support was too slow to resolve my technical issue.,53,Pending
+1381,2025-05-21,Smart Speaker,Europe,131.27,1,131.27,"Elegant design, worth every penny.",100,Completed
+1474,2025-05-21,VR Headset,Asia Pacific,765.37,5,3826.85,Customer support was too slow to resolve my technical issue.,7,Cancelled
+1691,2025-05-22,Smart Speaker,Latin America,167.01,4,668.04,"Build quality feels premium, but the mobile app needs an update.",17,Pending
+1452,2025-05-22,Smart Watch,Middle East,56.07,2,112.14,Best value for money in this category.,5,Completed
+1904,2025-05-24,Wireless Earbuds,Asia Pacific,53.71,4,214.84,"The interface is smooth, but I experience occasional connectivity issues.",83,Completed
+1388,2025-05-24,VR Headset,Middle East,789.48,3,2368.44,"Build quality feels premium, but the mobile app needs an update.",4,Completed
+1420,2025-05-25,Robot Vacuum,Latin America,570.7,5,2853.5,Customer support was too slow to resolve my technical issue.,26,Pending
+1964,2025-05-25,Robot Vacuum,Latin America,385.53,3,1156.59,Customer support was too slow to resolve my technical issue.,62,Completed
+1586,2025-05-25,Smart Watch,Europe,90.21,5,451.05,"Build quality feels premium, but the mobile app needs an update.",58,Cancelled
+1738,2025-05-26,Smart Watch,Asia Pacific,134.75,3,404.25,"Excellent product, setup was very intuitive.",24,Pending
+1311,2025-05-27,VR Headset,Europe,678.93,3,2036.79,"The interface is smooth, but I experience occasional connectivity issues.",57,Completed
+1454,2025-05-30,Robot Vacuum,Middle East,399.09,5,1995.45,"The interface is smooth, but I experience occasional connectivity issues.",100,Pending
+1487,2025-05-30,Robot Vacuum,Asia Pacific,451.96,1,451.96,Highly recommended! The integration with other devices is seamless.,7,Completed
+1107,2025-05-30,Robot Vacuum,Asia Pacific,533.54,4,2134.16,Shipping was fast but the packaging arrived slightly damaged.,31,Completed
+1215,2025-06-03,VR Headset,Asia Pacific,718.71,1,718.71,"Build quality feels premium, but the mobile app needs an update.",10,Pending
+1449,2025-06-04,Robot Vacuum,Europe,338.49,5,1692.45,"Battery life is below expectations, considering a return.",89,Cancelled
+1447,2025-06-04,Smart Watch,Asia Pacific,157.86,5,789.3,Highly recommended! The integration with other devices is seamless.,27,Completed
+1718,2025-06-06,Wireless Earbuds,Middle East,184.61,4,738.44,"Build quality feels premium, but the mobile app needs an update.",3,Pending
+1636,2025-06-07,VR Headset,North America,604.78,4,2419.12,"Battery life is below expectations, considering a return.",56,Completed
+1156,2025-06-08,Smart Speaker,North America,171.79,5,858.95,Shipping was fast but the packaging arrived slightly damaged.,23,Completed
+1108,2025-06-09,Wireless Earbuds,Latin America,138.29,4,553.16,Highly recommended! The integration with other devices is seamless.,91,Completed
+1462,2025-06-09,Smart Speaker,Latin America,72.89,4,291.56,"The interface is smooth, but I experience occasional connectivity issues.",2,Completed
+1210,2025-06-10,Smart Speaker,Middle East,133.14,5,665.7,Customer support was too slow to resolve my technical issue.,38,Pending
+1294,2025-06-11,Wireless Earbuds,Middle East,172.0,5,860.0,"The interface is smooth, but I experience occasional connectivity issues.",64,Pending
+1352,2025-06-11,Robot Vacuum,Middle East,302.37,4,1209.48,Highly recommended! The integration with other devices is seamless.,23,Cancelled
+1687,2025-06-13,Smart Speaker,North America,139.99,3,419.97,"The interface is smooth, but I experience occasional connectivity issues.",93,Completed
+1699,2025-06-13,Smart Speaker,North America,61.72,4,246.88,"Elegant design, worth every penny.",39,Cancelled
+1168,2025-06-14,Smart Watch,North America,173.91,1,173.91,"The interface is smooth, but I experience occasional connectivity issues.",34,Cancelled
+1028,2025-06-14,Wireless Earbuds,North America,152.65,3,457.95,"Build quality feels premium, but the mobile app needs an update.",81,Pending
+1155,2025-06-15,Robot Vacuum,North America,526.71,1,526.71,"Battery life is below expectations, considering a return.",74,Pending
+1987,2025-06-17,VR Headset,Latin America,993.17,4,3972.68,Customer support was too slow to resolve my technical issue.,94,Cancelled
+1484,2025-06-17,VR Headset,North America,961.77,2,1923.54,Best value for money in this category.,89,Completed
+1113,2025-06-17,VR Headset,Latin America,651.36,5,3256.8,"Battery life is below expectations, considering a return.",10,Completed
+1371,2025-06-18,Smart Watch,North America,149.59,5,747.95,Shipping was fast but the packaging arrived slightly damaged.,54,Pending
+1877,2025-06-19,Wireless Earbuds,Europe,53.55,4,214.2,"Battery life is below expectations, considering a return.",23,Cancelled
+1971,2025-06-22,Smart Watch,Middle East,114.43,3,343.29,Customer support was too slow to resolve my technical issue.,71,Pending
+1326,2025-06-23,Smart Speaker,North America,113.6,1,113.6,"Elegant design, worth every penny.",47,Completed
+1438,2025-06-23,Smart Watch,Asia Pacific,184.48,1,184.48,"Build quality feels premium, but the mobile app needs an update.",88,Pending
+1495,2025-06-23,Smart Speaker,Europe,170.84,5,854.2,"The interface is smooth, but I experience occasional connectivity issues.",48,Cancelled
+1978,2025-06-24,Smart Watch,North America,100.13,3,300.39,"Excellent product, setup was very intuitive.",85,Completed
+1852,2025-06-24,Robot Vacuum,Europe,420.08,1,420.08,Shipping was fast but the packaging arrived slightly damaged.,69,Completed
+1723,2025-06-24,Smart Speaker,Europe,174.27,2,348.54,"Battery life is below expectations, considering a return.",82,Completed
+1074,2025-06-25,Wireless Earbuds,Latin America,156.33,1,156.33,Customer support was too slow to resolve my technical issue.,99,Pending
+1627,2025-06-25,VR Headset,Asia Pacific,779.64,3,2338.92,Highly recommended! The integration with other devices is seamless.,70,Cancelled
+1390,2025-06-26,VR Headset,Middle East,511.26,4,2045.04,Customer support was too slow to resolve my technical issue.,57,Completed
+1185,2025-06-27,Robot Vacuum,Europe,505.44,1,505.44,"Battery life is below expectations, considering a return.",5,Pending
+1569,2025-06-28,Wireless Earbuds,Europe,198.71,5,993.55,Highly recommended! The integration with other devices is seamless.,82,Completed
+1763,2025-06-28,Wireless Earbuds,Asia Pacific,178.33,1,178.33,"Build quality feels premium, but the mobile app needs an update.",8,Completed
+1827,2025-06-28,Wireless Earbuds,North America,111.21,1,111.21,Best value for money in this category.,63,Cancelled
+1419,2025-06-29,Smart Watch,Asia Pacific,89.21,3,267.63,"Elegant design, worth every penny.",7,Cancelled
+1821,2025-06-29,Smart Speaker,Asia Pacific,74.91,5,374.55,"Elegant design, worth every penny.",43,Completed
+1614,2025-06-29,Smart Speaker,Asia Pacific,182.42,4,729.68,"Elegant design, worth every penny.",24,Cancelled
+1306,2025-06-29,Wireless Earbuds,North America,103.48,5,517.4,Shipping was fast but the packaging arrived slightly damaged.,6,Completed
+1621,2025-06-30,Robot Vacuum,Asia Pacific,477.73,1,477.73,Customer support was too slow to resolve my technical issue.,23,Pending
+1455,2025-06-30,Robot Vacuum,Asia Pacific,584.05,3,1752.15,"Battery life is below expectations, considering a return.",75,Cancelled
+1334,2025-07-01,Robot Vacuum,Latin America,453.91,3,1361.73,Best value for money in this category.,67,Pending
+1939,2025-07-01,Wireless Earbuds,Asia Pacific,136.86,2,273.72,Shipping was fast but the packaging arrived slightly damaged.,71,Completed
+1982,2025-07-01,Smart Speaker,Asia Pacific,74.45,4,297.8,"Battery life is below expectations, considering a return.",2,Cancelled
+1613,2025-07-01,VR Headset,Asia Pacific,719.44,3,2158.32,Customer support was too slow to resolve my technical issue.,50,Cancelled
+1351,2025-07-02,Robot Vacuum,North America,429.4,4,1717.6,Best value for money in this category.,80,Completed
+1103,2025-07-03,Wireless Earbuds,North America,124.05,5,620.25,Customer support was too slow to resolve my technical issue.,92,Completed
+1640,2025-07-03,Smart Speaker,North America,137.86,5,689.3,"Elegant design, worth every penny.",73,Cancelled
+1710,2025-07-03,Robot Vacuum,Middle East,364.14,5,1820.7,"The interface is smooth, but I experience occasional connectivity issues.",34,Completed
+1466,2025-07-04,Smart Speaker,North America,98.92,3,296.76,"Build quality feels premium, but the mobile app needs an update.",8,Pending
+1434,2025-07-05,Smart Speaker,North America,49.64,1,49.64,"Battery life is below expectations, considering a return.",83,Pending
+1276,2025-07-05,Wireless Earbuds,Europe,130.42,3,391.26,Highly recommended! The integration with other devices is seamless.,85,Cancelled
+1824,2025-07-06,Robot Vacuum,Middle East,594.61,1,594.61,Best value for money in this category.,71,Cancelled
+1293,2025-07-08,VR Headset,North America,588.46,3,1765.38,Best value for money in this category.,35,Pending
+1919,2025-07-08,VR Headset,Asia Pacific,517.83,1,517.83,"Excellent product, setup was very intuitive.",70,Pending
+1836,2025-07-11,Robot Vacuum,Latin America,579.11,4,2316.44,"Build quality feels premium, but the mobile app needs an update.",74,Cancelled
+1061,2025-07-12,Robot Vacuum,Middle East,558.72,1,558.72,"Elegant design, worth every penny.",79,Cancelled
+1180,2025-07-12,Robot Vacuum,Latin America,450.85,4,1803.4,"Battery life is below expectations, considering a return.",17,Cancelled
+1672,2025-07-15,Robot Vacuum,North America,574.56,5,2872.8,"Battery life is below expectations, considering a return.",88,Pending
+1228,2025-07-15,Smart Watch,Asia Pacific,156.53,2,313.06,"Elegant design, worth every penny.",26,Cancelled
+1084,2025-07-16,Smart Speaker,Latin America,171.28,5,856.4,"Excellent product, setup was very intuitive.",3,Pending
+1528,2025-07-17,Smart Watch,Asia Pacific,106.11,3,318.33,Shipping was fast but the packaging arrived slightly damaged.,71,Completed
+1506,2025-07-18,Smart Speaker,Latin America,174.36,5,871.8,"Build quality feels premium, but the mobile app needs an update.",63,Cancelled
+1453,2025-07-20,VR Headset,North America,502.4,5,2512.0,"Build quality feels premium, but the mobile app needs an update.",57,Completed
+1594,2025-07-20,Wireless Earbuds,Europe,93.61,1,93.61,Shipping was fast but the packaging arrived slightly damaged.,49,Pending
+1159,2025-07-21,VR Headset,Europe,625.19,1,625.19,"Excellent product, setup was very intuitive.",27,Completed
+1562,2025-07-21,Robot Vacuum,Asia Pacific,390.63,3,1171.89,"Build quality feels premium, but the mobile app needs an update.",30,Pending
+1096,2025-07-21,VR Headset,Asia Pacific,672.8,2,1345.6,Customer support was too slow to resolve my technical issue.,56,Pending
+1945,2025-07-21,VR Headset,Europe,843.01,3,2529.03,"Build quality feels premium, but the mobile app needs an update.",98,Completed
+1291,2025-07-22,VR Headset,North America,512.27,4,2049.08,"Excellent product, setup was very intuitive.",46,Completed
+1018,2025-07-22,Smart Watch,Latin America,116.12,5,580.6,"Build quality feels premium, but the mobile app needs an update.",13,Pending
+1238,2025-07-24,Smart Speaker,Asia Pacific,99.03,5,495.15,"The interface is smooth, but I experience occasional connectivity issues.",26,Completed
+1235,2025-07-24,Smart Speaker,Latin America,67.73,1,67.73,"Elegant design, worth every penny.",3,Pending
+1052,2025-07-24,Smart Watch,Latin America,156.34,2,312.68,Shipping was fast but the packaging arrived slightly damaged.,97,Pending
+1946,2025-07-24,Robot Vacuum,North America,385.18,3,1155.54,"Battery life is below expectations, considering a return.",72,Completed
+1431,2025-07-25,Smart Watch,Asia Pacific,174.48,4,697.92,Customer support was too slow to resolve my technical issue.,77,Completed
+1612,2025-07-25,Robot Vacuum,Latin America,441.78,2,883.56,Customer support was too slow to resolve my technical issue.,91,Pending
+1811,2025-07-28,Smart Speaker,Asia Pacific,175.76,5,878.8,Best value for money in this category.,83,Completed
+1097,2025-07-28,Wireless Earbuds,Middle East,153.94,4,615.76,"Elegant design, worth every penny.",21,Completed
+1779,2025-07-28,Smart Watch,Latin America,55.01,2,110.02,"The interface is smooth, but I experience occasional connectivity issues.",3,Pending
+1787,2025-07-29,VR Headset,North America,741.54,5,3707.7,"Battery life is below expectations, considering a return.",5,Cancelled
+1458,2025-07-31,Wireless Earbuds,Asia Pacific,158.13,2,316.26,Best value for money in this category.,10,Pending
+1573,2025-08-01,Smart Speaker,North America,96.18,5,480.9,"Excellent product, setup was very intuitive.",28,Completed
+1561,2025-08-04,Smart Speaker,Europe,102.22,1,102.22,Highly recommended! The integration with other devices is seamless.,15,Cancelled
+1796,2025-08-04,Wireless Earbuds,Middle East,144.55,2,289.1,"Battery life is below expectations, considering a return.",42,Pending
+1214,2025-08-04,Robot Vacuum,North America,409.4,2,818.8,"Elegant design, worth every penny.",1,Pending
+1697,2025-08-04,Robot Vacuum,Europe,387.53,4,1550.12,"The interface is smooth, but I experience occasional connectivity issues.",31,Cancelled
+1405,2025-08-05,Wireless Earbuds,North America,103.11,4,412.44,Best value for money in this category.,42,Pending
+1868,2025-08-05,Robot Vacuum,Asia Pacific,474.45,1,474.45,Highly recommended! The integration with other devices is seamless.,57,Cancelled
+1209,2025-08-05,Wireless Earbuds,North America,151.73,4,606.92,"Elegant design, worth every penny.",81,Completed
+1357,2025-08-06,Smart Watch,Europe,148.68,3,446.04,Best value for money in this category.,3,Pending
+1341,2025-08-06,VR Headset,North America,855.51,3,2566.53,Highly recommended! The integration with other devices is seamless.,79,Cancelled
+1851,2025-08-07,Smart Watch,Middle East,192.56,5,962.8,Best value for money in this category.,76,Pending
+1364,2025-08-07,Robot Vacuum,North America,448.03,4,1792.12,"Battery life is below expectations, considering a return.",95,Cancelled
+1149,2025-08-08,VR Headset,Latin America,584.51,5,2922.55,Customer support was too slow to resolve my technical issue.,86,Completed
+1638,2025-08-10,Robot Vacuum,Middle East,300.82,5,1504.1,"The interface is smooth, but I experience occasional connectivity issues.",54,Pending
+1557,2025-08-10,Wireless Earbuds,Middle East,170.96,4,683.84,"Build quality feels premium, but the mobile app needs an update.",96,Cancelled
+1679,2025-08-11,Wireless Earbuds,Asia Pacific,127.43,3,382.29,"The interface is smooth, but I experience occasional connectivity issues.",48,Cancelled
+1197,2025-08-11,Robot Vacuum,Middle East,446.88,4,1787.52,Best value for money in this category.,93,Pending
+1826,2025-08-12,Smart Speaker,Middle East,135.58,5,677.9,"Build quality feels premium, but the mobile app needs an update.",85,Pending
+1541,2025-08-13,Smart Watch,Asia Pacific,184.62,2,369.24,"Elegant design, worth every penny.",51,Pending
+1810,2025-08-13,Wireless Earbuds,Latin America,58.08,2,116.16,"Battery life is below expectations, considering a return.",91,Cancelled
+1776,2025-08-14,Smart Speaker,North America,191.3,5,956.5,"Elegant design, worth every penny.",97,Cancelled
+1464,2025-08-15,Robot Vacuum,Europe,438.99,4,1755.96,"The interface is smooth, but I experience occasional connectivity issues.",4,Pending
+1772,2025-08-15,Wireless Earbuds,Asia Pacific,135.42,1,135.42,"Elegant design, worth every penny.",96,Pending
+1950,2025-08-15,VR Headset,Latin America,743.18,1,743.18,Customer support was too slow to resolve my technical issue.,89,Completed
+1830,2025-08-17,Robot Vacuum,Latin America,470.67,3,1412.01,Best value for money in this category.,0,Completed
+1727,2025-08-17,Smart Watch,Europe,49.71,4,198.84,Customer support was too slow to resolve my technical issue.,81,Cancelled
+1508,2025-08-18,Smart Speaker,North America,123.96,5,619.8,"Build quality feels premium, but the mobile app needs an update.",40,Pending
+1439,2025-08-19,Smart Watch,North America,128.98,4,515.92,"The interface is smooth, but I experience occasional connectivity issues.",36,Pending
+1968,2025-08-20,Smart Watch,Latin America,63.56,4,254.24,"Battery life is below expectations, considering a return.",56,Cancelled
+1884,2025-08-21,Wireless Earbuds,Middle East,98.88,1,98.88,Shipping was fast but the packaging arrived slightly damaged.,20,Pending
+1413,2025-08-21,Wireless Earbuds,Europe,150.65,1,150.65,Customer support was too slow to resolve my technical issue.,53,Completed
+1593,2025-08-21,Robot Vacuum,Europe,317.65,2,635.3,Highly recommended! The integration with other devices is seamless.,45,Completed
+1908,2025-08-24,Smart Watch,Latin America,196.93,5,984.65,"The interface is smooth, but I experience occasional connectivity issues.",41,Pending
+1386,2025-08-24,Smart Watch,Middle East,188.52,2,377.04,Best value for money in this category.,82,Cancelled
+1659,2025-08-25,Robot Vacuum,Middle East,486.17,4,1944.68,"Battery life is below expectations, considering a return.",81,Pending
+1047,2025-08-25,VR Headset,Latin America,521.63,3,1564.89,Customer support was too slow to resolve my technical issue.,7,Completed
+1831,2025-08-26,Wireless Earbuds,Middle East,152.95,4,611.8,"Battery life is below expectations, considering a return.",37,Cancelled
+1521,2025-08-26,VR Headset,Latin America,657.17,5,3285.85,"Excellent product, setup was very intuitive.",83,Completed
+1921,2025-08-27,Smart Watch,Middle East,69.63,5,348.15,Best value for money in this category.,32,Completed
+1602,2025-08-27,Robot Vacuum,Asia Pacific,406.99,5,2034.95,"Excellent product, setup was very intuitive.",24,Pending
+1871,2025-08-28,Robot Vacuum,Middle East,414.61,1,414.61,"Excellent product, setup was very intuitive.",87,Cancelled
+1070,2025-08-28,VR Headset,Asia Pacific,658.66,4,2634.64,"The interface is smooth, but I experience occasional connectivity issues.",23,Pending
+1360,2025-08-28,Robot Vacuum,Latin America,342.55,4,1370.2,"The interface is smooth, but I experience occasional connectivity issues.",15,Pending
+1657,2025-08-29,Wireless Earbuds,Latin America,132.6,2,265.2,Customer support was too slow to resolve my technical issue.,63,Cancelled
+1174,2025-08-29,Smart Speaker,Asia Pacific,190.88,1,190.88,Customer support was too slow to resolve my technical issue.,50,Pending
+1286,2025-08-29,Smart Speaker,Asia Pacific,196.72,4,786.88,"Battery life is below expectations, considering a return.",99,Pending
+1783,2025-08-30,VR Headset,Latin America,872.24,4,3488.96,"Battery life is below expectations, considering a return.",79,Pending
+1071,2025-09-01,Smart Speaker,Europe,54.88,1,54.88,"The interface is smooth, but I experience occasional connectivity issues.",6,Pending
+1078,2025-09-03,Robot Vacuum,Latin America,523.1,1,523.1,Shipping was fast but the packaging arrived slightly damaged.,76,Pending
+1965,2025-09-04,VR Headset,Middle East,916.8,4,3667.2,"Battery life is below expectations, considering a return.",23,Pending
+1766,2025-09-04,Wireless Earbuds,Latin America,121.42,3,364.26,"Battery life is below expectations, considering a return.",85,Completed
+1645,2025-09-05,Smart Watch,Europe,56.84,4,227.36,Highly recommended! The integration with other devices is seamless.,57,Cancelled
+1101,2025-09-05,Smart Watch,Asia Pacific,102.27,3,306.81,"The interface is smooth, but I experience occasional connectivity issues.",43,Completed
+1906,2025-09-05,VR Headset,Latin America,871.64,4,3486.56,"Elegant design, worth every penny.",54,Completed
+1404,2025-09-07,VR Headset,North America,805.95,5,4029.75,Highly recommended! The integration with other devices is seamless.,15,Pending
+1676,2025-09-08,VR Headset,North America,706.22,1,706.22,"Build quality feels premium, but the mobile app needs an update.",66,Cancelled
+1432,2025-09-09,Smart Speaker,Latin America,196.79,4,787.16,Best value for money in this category.,59,Completed
+1913,2025-09-09,Smart Speaker,Europe,57.18,3,171.54,"The interface is smooth, but I experience occasional connectivity issues.",6,Cancelled
+1443,2025-09-09,Smart Speaker,North America,88.99,1,88.99,"Elegant design, worth every penny.",42,Cancelled
+1587,2025-09-11,Robot Vacuum,Europe,584.67,4,2338.68,"Elegant design, worth every penny.",73,Pending
+1260,2025-09-12,Smart Watch,North America,163.82,1,163.82,"Battery life is below expectations, considering a return.",15,Pending
+1191,2025-09-12,Wireless Earbuds,North America,116.43,5,582.15,"Battery life is below expectations, considering a return.",44,Cancelled
+1207,2025-09-13,Smart Watch,Asia Pacific,176.8,5,884.0,Highly recommended! The integration with other devices is seamless.,69,Cancelled
+1290,2025-09-13,Wireless Earbuds,North America,157.83,5,789.15,Best value for money in this category.,38,Pending
+1472,2025-09-14,Robot Vacuum,Asia Pacific,494.23,4,1976.92,"Excellent product, setup was very intuitive.",82,Completed
+1165,2025-09-15,Wireless Earbuds,Latin America,110.36,4,441.44,"Elegant design, worth every penny.",44,Pending
+1577,2025-09-17,Smart Watch,Latin America,60.68,3,182.04,Highly recommended! The integration with other devices is seamless.,93,Cancelled
+1422,2025-09-18,Smart Speaker,Latin America,54.79,1,54.79,Best value for money in this category.,33,Cancelled
+1845,2025-09-18,Robot Vacuum,North America,474.87,4,1899.48,Best value for money in this category.,100,Completed
+1305,2025-09-20,Smart Speaker,Latin America,130.85,5,654.25,Highly recommended! The integration with other devices is seamless.,83,Completed
+1157,2025-09-20,Wireless Earbuds,Europe,147.04,3,441.12,"The interface is smooth, but I experience occasional connectivity issues.",49,Completed
+1808,2025-09-20,Smart Speaker,Latin America,62.49,1,62.49,"Excellent product, setup was very intuitive.",44,Cancelled
+1083,2025-09-22,Wireless Earbuds,Asia Pacific,50.66,2,101.32,Shipping was fast but the packaging arrived slightly damaged.,85,Cancelled
+1616,2025-09-23,Robot Vacuum,Europe,442.47,2,884.94,Customer support was too slow to resolve my technical issue.,63,Completed
+1153,2025-09-25,VR Headset,Europe,829.19,2,1658.38,"Build quality feels premium, but the mobile app needs an update.",15,Pending
+1181,2025-09-25,Robot Vacuum,Europe,572.4,1,572.4,Shipping was fast but the packaging arrived slightly damaged.,93,Pending
+1633,2025-09-25,Robot Vacuum,Latin America,463.05,2,926.1,Best value for money in this category.,92,Completed
+1622,2025-09-26,Smart Watch,Asia Pacific,125.92,3,377.76,"Battery life is below expectations, considering a return.",0,Completed
+1087,2025-09-28,Wireless Earbuds,North America,50.97,3,152.91,"Battery life is below expectations, considering a return.",33,Cancelled
+1639,2025-09-28,Smart Watch,Middle East,180.41,4,721.64,Customer support was too slow to resolve my technical issue.,31,Pending
+1060,2025-10-01,VR Headset,Middle East,570.44,4,2281.76,Best value for money in this category.,66,Cancelled
+1175,2025-10-01,VR Headset,Asia Pacific,815.92,5,4079.6,"Build quality feels premium, but the mobile app needs an update.",54,Cancelled
+1463,2025-10-01,Smart Watch,Asia Pacific,54.83,1,54.83,"The interface is smooth, but I experience occasional connectivity issues.",22,Pending
+1683,2025-10-03,VR Headset,Europe,538.47,2,1076.94,Customer support was too slow to resolve my technical issue.,1,Completed
+1398,2025-10-04,Robot Vacuum,North America,330.01,1,330.01,"Battery life is below expectations, considering a return.",91,Cancelled
+1918,2025-10-05,Robot Vacuum,Asia Pacific,400.17,1,400.17,"The interface is smooth, but I experience occasional connectivity issues.",14,Pending
+1564,2025-10-07,Smart Speaker,Middle East,196.38,5,981.9,"Elegant design, worth every penny.",20,Completed
+1296,2025-10-07,VR Headset,Latin America,564.02,3,1692.06,Customer support was too slow to resolve my technical issue.,9,Pending
+1348,2025-10-07,Smart Watch,Middle East,68.8,5,344.0,Customer support was too slow to resolve my technical issue.,48,Cancelled
+1219,2025-10-08,Smart Speaker,Middle East,80.91,2,161.82,Customer support was too slow to resolve my technical issue.,70,Pending
+1828,2025-10-08,Wireless Earbuds,North America,123.7,1,123.7,"Excellent product, setup was very intuitive.",69,Pending
+1568,2025-10-10,Smart Speaker,Europe,107.16,4,428.64,"The interface is smooth, but I experience occasional connectivity issues.",74,Pending
+1711,2025-10-11,Wireless Earbuds,Middle East,171.95,5,859.75,Customer support was too slow to resolve my technical issue.,74,Cancelled
+1846,2025-10-12,VR Headset,Asia Pacific,706.4,1,706.4,Shipping was fast but the packaging arrived slightly damaged.,45,Pending
+1369,2025-10-12,VR Headset,Latin America,998.72,3,2996.16,"Elegant design, worth every penny.",33,Cancelled
+1467,2025-10-12,VR Headset,North America,601.63,3,1804.89,"Battery life is below expectations, considering a return.",42,Pending
+1301,2025-10-12,Wireless Earbuds,Middle East,134.05,1,134.05,"Elegant design, worth every penny.",94,Completed
+1601,2025-10-15,Smart Speaker,Europe,70.35,1,70.35,"Excellent product, setup was very intuitive.",20,Pending
+1902,2025-10-15,Smart Watch,Middle East,71.66,2,143.32,Shipping was fast but the packaging arrived slightly damaged.,60,Pending
+1833,2025-10-16,Smart Watch,Middle East,171.79,1,171.79,Shipping was fast but the packaging arrived slightly damaged.,19,Pending
+1109,2025-10-16,Wireless Earbuds,Middle East,161.22,5,806.1,"Excellent product, setup was very intuitive.",86,Cancelled
+1743,2025-10-17,Smart Watch,Middle East,157.39,2,314.78,Best value for money in this category.,69,Completed
+1515,2025-10-17,VR Headset,Middle East,850.29,5,4251.45,"The interface is smooth, but I experience occasional connectivity issues.",53,Cancelled
+1744,2025-10-17,Smart Watch,Middle East,148.31,1,148.31,"The interface is smooth, but I experience occasional connectivity issues.",10,Pending
+1931,2025-10-17,VR Headset,Asia Pacific,825.37,5,4126.85,"Battery life is below expectations, considering a return.",72,Cancelled
+1563,2025-10-17,Smart Speaker,Middle East,49.84,3,149.52,Best value for money in this category.,74,Pending
+1674,2025-10-17,VR Headset,North America,664.68,3,1994.04,Highly recommended! The integration with other devices is seamless.,54,Completed
+1002,2025-10-17,Smart Speaker,Latin America,175.82,5,879.1,"Excellent product, setup was very intuitive.",35,Cancelled
+1789,2025-10-18,Smart Watch,Middle East,111.16,3,333.48,Shipping was fast but the packaging arrived slightly damaged.,42,Pending
+1813,2025-10-19,VR Headset,Europe,862.35,2,1724.7,"The interface is smooth, but I experience occasional connectivity issues.",32,Completed
+1372,2025-10-20,VR Headset,Europe,547.84,2,1095.68,"Build quality feels premium, but the mobile app needs an update.",75,Cancelled
+1806,2025-10-20,Robot Vacuum,North America,520.9,3,1562.7,"Elegant design, worth every penny.",32,Completed
+1272,2025-10-21,Smart Watch,North America,140.25,4,561.0,"The interface is smooth, but I experience occasional connectivity issues.",85,Pending
+1339,2025-10-21,Smart Watch,Asia Pacific,128.31,2,256.62,Customer support was too slow to resolve my technical issue.,0,Cancelled
+1182,2025-10-22,Robot Vacuum,Europe,459.98,2,919.96,"Battery life is below expectations, considering a return.",18,Pending
+1548,2025-10-23,Wireless Earbuds,Latin America,100.82,2,201.64,Highly recommended! The integration with other devices is seamless.,28,Pending
+1233,2025-10-25,Wireless Earbuds,Latin America,175.8,3,527.4,"Elegant design, worth every penny.",68,Cancelled
+1038,2025-10-25,VR Headset,Europe,794.14,4,3176.56,"Battery life is below expectations, considering a return.",99,Pending
+1337,2025-10-26,Smart Speaker,North America,71.02,5,355.1,"Build quality feels premium, but the mobile app needs an update.",82,Completed
+1552,2025-10-27,VR Headset,Middle East,916.64,2,1833.28,"Excellent product, setup was very intuitive.",36,Cancelled
+1549,2025-10-27,Robot Vacuum,Europe,442.6,5,2213.0,"Excellent product, setup was very intuitive.",77,Pending
+1643,2025-10-28,Wireless Earbuds,Latin America,58.74,3,176.22,Shipping was fast but the packaging arrived slightly damaged.,30,Cancelled
+1363,2025-10-29,VR Headset,Middle East,666.25,1,666.25,"Excellent product, setup was very intuitive.",16,Pending
+1665,2025-10-29,VR Headset,Europe,947.53,4,3790.12,"Build quality feels premium, but the mobile app needs an update.",71,Cancelled
+1137,2025-10-30,Smart Watch,Latin America,170.09,3,510.27,"Build quality feels premium, but the mobile app needs an update.",88,Cancelled
+1858,2025-10-30,Wireless Earbuds,North America,142.64,4,570.56,"Battery life is below expectations, considering a return.",76,Cancelled
+1320,2025-10-31,Wireless Earbuds,North America,134.27,3,402.81,Highly recommended! The integration with other devices is seamless.,46,Completed
+1393,2025-11-01,Smart Speaker,Europe,108.86,4,435.44,Highly recommended! The integration with other devices is seamless.,87,Completed
+1538,2025-11-01,VR Headset,Asia Pacific,650.91,5,3254.55,"Battery life is below expectations, considering a return.",97,Pending
+1098,2025-11-01,Wireless Earbuds,North America,86.96,2,173.92,"The interface is smooth, but I experience occasional connectivity issues.",66,Cancelled
+1974,2025-11-02,Robot Vacuum,Latin America,506.55,3,1519.65,"The interface is smooth, but I experience occasional connectivity issues.",89,Cancelled
+1231,2025-11-03,Smart Watch,North America,194.57,4,778.28,"The interface is smooth, but I experience occasional connectivity issues.",18,Cancelled
+1254,2025-11-04,Smart Watch,Latin America,73.03,5,365.15,Customer support was too slow to resolve my technical issue.,66,Cancelled
+1227,2025-11-04,Wireless Earbuds,Asia Pacific,172.7,3,518.1,Highly recommended! The integration with other devices is seamless.,26,Cancelled
+1025,2025-11-04,VR Headset,Asia Pacific,749.79,2,1499.58,"Battery life is below expectations, considering a return.",62,Pending
+1033,2025-11-05,Wireless Earbuds,Middle East,70.12,2,140.24,"Elegant design, worth every penny.",90,Cancelled
+1942,2025-11-06,Robot Vacuum,Asia Pacific,599.0,2,1198.0,Highly recommended! The integration with other devices is seamless.,42,Cancelled
+1773,2025-11-07,Smart Speaker,Middle East,157.47,1,157.47,"The interface is smooth, but I experience occasional connectivity issues.",37,Completed
+1424,2025-11-08,Smart Speaker,Europe,133.77,4,535.08,Shipping was fast but the packaging arrived slightly damaged.,32,Completed
+1716,2025-11-08,Smart Speaker,Asia Pacific,110.16,2,220.32,"Build quality feels premium, but the mobile app needs an update.",90,Pending
+1629,2025-11-08,Smart Speaker,Europe,148.38,5,741.9,"Elegant design, worth every penny.",97,Completed
+1800,2025-11-08,VR Headset,Asia Pacific,836.45,2,1672.9,Highly recommended! The integration with other devices is seamless.,10,Pending
+1637,2025-11-09,VR Headset,Latin America,943.13,3,2829.39,"Excellent product, setup was very intuitive.",20,Completed
+1600,2025-11-09,Wireless Earbuds,Middle East,81.19,3,243.57,"Battery life is below expectations, considering a return.",69,Completed
+1115,2025-11-10,Smart Watch,North America,194.78,3,584.34,"Build quality feels premium, but the mobile app needs an update.",37,Pending
+1662,2025-11-10,Robot Vacuum,Europe,591.17,1,591.17,"Elegant design, worth every penny.",97,Pending
+1206,2025-11-11,Smart Watch,North America,139.06,2,278.12,Customer support was too slow to resolve my technical issue.,78,Cancelled
+1701,2025-11-12,Wireless Earbuds,North America,88.54,5,442.7,Shipping was fast but the packaging arrived slightly damaged.,8,Completed
+1707,2025-11-14,Smart Speaker,Asia Pacific,110.08,1,110.08,Best value for money in this category.,70,Cancelled
+1407,2025-11-16,Wireless Earbuds,Asia Pacific,147.8,2,295.6,"Excellent product, setup was very intuitive.",32,Pending
+1705,2025-11-16,Robot Vacuum,Middle East,550.86,5,2754.3,"The interface is smooth, but I experience occasional connectivity issues.",85,Pending
+1240,2025-11-16,Smart Speaker,Europe,154.14,1,154.14,Best value for money in this category.,39,Cancelled
+1160,2025-11-16,Smart Watch,Latin America,104.9,4,419.6,"The interface is smooth, but I experience occasional connectivity issues.",2,Pending
+1042,2025-11-16,Smart Watch,Asia Pacific,171.48,3,514.44,Shipping was fast but the packaging arrived slightly damaged.,67,Cancelled
+1920,2025-11-17,Smart Speaker,Asia Pacific,140.53,1,140.53,"Battery life is below expectations, considering a return.",1,Pending
+1840,2025-11-17,Smart Speaker,Latin America,180.56,4,722.24,Best value for money in this category.,11,Completed
+1876,2025-11-18,Smart Watch,Middle East,126.07,3,378.21,Customer support was too slow to resolve my technical issue.,21,Pending
+1760,2025-11-19,Smart Watch,Latin America,163.46,5,817.3,"Build quality feels premium, but the mobile app needs an update.",49,Pending
+1444,2025-11-19,VR Headset,Latin America,666.75,3,2000.25,"Build quality feels premium, but the mobile app needs an update.",81,Completed
+1981,2025-11-21,Smart Speaker,Europe,120.1,5,600.5,"Excellent product, setup was very intuitive.",9,Cancelled
+1336,2025-11-21,Wireless Earbuds,Latin America,83.82,2,167.64,"Excellent product, setup was very intuitive.",49,Cancelled
+1124,2025-11-22,Wireless Earbuds,Latin America,167.53,5,837.65,"Elegant design, worth every penny.",38,Pending
+1498,2025-11-23,Smart Watch,Asia Pacific,158.05,1,158.05,Highly recommended! The integration with other devices is seamless.,24,Completed
+1535,2025-11-24,VR Headset,Asia Pacific,830.7,5,4153.5,Shipping was fast but the packaging arrived slightly damaged.,39,Cancelled
+1793,2025-11-25,Smart Watch,North America,173.18,5,865.9,"The interface is smooth, but I experience occasional connectivity issues.",0,Completed
+1325,2025-11-26,Robot Vacuum,North America,482.46,3,1447.38,"Build quality feels premium, but the mobile app needs an update.",94,Completed
+1872,2025-11-26,Robot Vacuum,Asia Pacific,367.88,3,1103.64,Highly recommended! The integration with other devices is seamless.,31,Pending
+1729,2025-11-26,Robot Vacuum,Europe,450.84,2,901.68,Shipping was fast but the packaging arrived slightly damaged.,93,Cancelled
+1682,2025-11-26,Wireless Earbuds,North America,69.8,2,139.6,Shipping was fast but the packaging arrived slightly damaged.,0,Cancelled
+1400,2025-11-28,Wireless Earbuds,Europe,173.29,3,519.87,Customer support was too slow to resolve my technical issue.,3,Cancelled
+1505,2025-12-02,Smart Speaker,Europe,135.55,5,677.75,"Battery life is below expectations, considering a return.",55,Completed
+1801,2025-12-04,Robot Vacuum,Latin America,419.68,3,1259.04,Highly recommended! The integration with other devices is seamless.,30,Pending
+1936,2025-12-06,Smart Watch,North America,164.07,1,164.07,"Excellent product, setup was very intuitive.",47,Cancelled
+1492,2025-12-07,Smart Watch,North America,138.18,2,276.36,"Build quality feels premium, but the mobile app needs an update.",76,Pending
+1312,2025-12-08,Smart Watch,North America,128.91,3,386.73,Best value for money in this category.,39,Cancelled
+1027,2025-12-09,Robot Vacuum,North America,579.17,1,579.17,"Elegant design, worth every penny.",76,Cancelled
+1058,2025-12-10,Smart Watch,Middle East,170.62,2,341.24,"Battery life is below expectations, considering a return.",15,Cancelled
+1578,2025-12-12,Smart Speaker,North America,59.42,4,237.68,"Battery life is below expectations, considering a return.",27,Completed
+1376,2025-12-13,VR Headset,Europe,600.27,2,1200.54,"Build quality feels premium, but the mobile app needs an update.",24,Completed
+1540,2025-12-13,VR Headset,Middle East,699.89,3,2099.67,Shipping was fast but the packaging arrived slightly damaged.,45,Pending
+1004,2025-12-13,Smart Speaker,Latin America,53.2,3,159.6,Customer support was too slow to resolve my technical issue.,59,Cancelled
+1956,2025-12-13,Smart Watch,Latin America,135.35,4,541.4,"The interface is smooth, but I experience occasional connectivity issues.",58,Completed
+1257,2025-12-14,VR Headset,Latin America,788.34,5,3941.7,Best value for money in this category.,26,Pending
+1427,2025-12-14,Smart Watch,Europe,106.0,5,530.0,"Excellent product, setup was very intuitive.",100,Completed
+1930,2025-12-15,Smart Watch,Europe,57.49,1,57.49,"Elegant design, worth every penny.",87,Cancelled
+1658,2025-12-15,Wireless Earbuds,Asia Pacific,122.68,4,490.72,"Battery life is below expectations, considering a return.",51,Cancelled
+1441,2025-12-16,Smart Watch,Latin America,95.97,1,95.97,"The interface is smooth, but I experience occasional connectivity issues.",15,Completed
+1221,2025-12-16,VR Headset,Latin America,819.55,1,819.55,"Build quality feels premium, but the mobile app needs an update.",66,Pending
+1887,2025-12-16,VR Headset,North America,994.08,3,2982.24,"The interface is smooth, but I experience occasional connectivity issues.",51,Cancelled
+1724,2025-12-17,Robot Vacuum,Latin America,593.85,3,1781.55,Customer support was too slow to resolve my technical issue.,45,Cancelled
+1592,2025-12-17,VR Headset,Asia Pacific,511.48,4,2045.92,Best value for money in this category.,47,Pending
+1059,2025-12-17,Wireless Earbuds,Asia Pacific,145.51,3,436.53,"The interface is smooth, but I experience occasional connectivity issues.",10,Completed
+1292,2025-12-18,VR Headset,North America,751.79,1,751.79,Customer support was too slow to resolve my technical issue.,41,Completed
+1031,2025-12-19,Smart Speaker,Asia Pacific,54.71,2,109.42,Customer support was too slow to resolve my technical issue.,36,Pending
+1558,2025-12-20,Smart Speaker,Latin America,118.25,1,118.25,"Elegant design, worth every penny.",63,Completed
+1914,2025-12-20,VR Headset,Europe,921.08,3,2763.24,"Build quality feels premium, but the mobile app needs an update.",32,Pending
+1900,2025-12-21,Robot Vacuum,North America,470.39,1,470.39,"Excellent product, setup was very intuitive.",59,Completed
+1057,2025-12-21,VR Headset,Europe,634.96,1,634.96,Customer support was too slow to resolve my technical issue.,77,Cancelled
+1406,2025-12-21,VR Headset,Middle East,986.75,3,2960.25,Best value for money in this category.,92,Pending
+1016,2025-12-24,Wireless Earbuds,Latin America,81.45,5,407.25,Highly recommended! The integration with other devices is seamless.,39,Pending
+1229,2025-12-25,Smart Watch,Asia Pacific,144.16,3,432.48,Best value for money in this category.,85,Completed
+1478,2025-12-25,Wireless Earbuds,Europe,89.73,4,358.92,"The interface is smooth, but I experience occasional connectivity issues.",86,Pending
+1746,2025-12-26,Robot Vacuum,Asia Pacific,485.41,5,2427.05,Best value for money in this category.,85,Completed
+1572,2025-12-28,Wireless Earbuds,Europe,168.96,5,844.8,"Excellent product, setup was very intuitive.",93,Completed
+1450,2025-12-28,Wireless Earbuds,Latin America,85.59,2,171.18,Customer support was too slow to resolve my technical issue.,2,Pending
+1866,2025-12-29,Smart Watch,Middle East,155.06,3,465.18,"Build quality feels premium, but the mobile app needs an update.",46,Completed
+1819,2025-12-29,Wireless Earbuds,Middle East,177.59,4,710.36,"Elegant design, worth every penny.",77,Cancelled
+1556,2025-12-31,Robot Vacuum,Middle East,377.47,5,1887.35,"Elegant design, worth every penny.",11,Completed
