@@ -1,4 +1,4 @@
-﻿"""NexusPulse AI - Forecasting Engine
+"""NexusPulse AI - Forecasting Engine
 
 Multi-model forecasting with automatic comparison:
   - Prophet (Facebook/Meta): Best for seasonal + trend decomposition
@@ -48,12 +48,12 @@ class Forecaster:
     """Multi-model forecaster with automatic comparison."""
 
     def __init__(self):
-        self._holtwinters_available = False  # Disabled on Windows
+        self._holtwinters_available = False
         self._statsmodels_available = False
 
         try:
             from statsmodels.tsa.holtwinters import ExponentialSmoothing
-            self._holtwinters_available = False  # Disabled - use SARIMA instead
+            self._holtwinters_available = True
         except ImportError:
             print("[Forecaster] Holt-Winters not available — skipping")
 
@@ -190,26 +190,31 @@ class Forecaster:
             seasonal_period = 12 if n >= 24 else 6
 
             # Fit model on training data
+            # Use smaller seasonal period if data is limited
+            if len(train) < 2 * seasonal_period:
+                seasonal_period = max(3, len(train) // 3)
+
             model = ExponentialSmoothing(
                 train,
                 trend="add",
-                seasonal="add",
-                seasonal_periods=seasonal_period,
+                seasonal="add" if len(train) >= 2 * seasonal_period else None,
+                seasonal_periods=seasonal_period if len(train) >= 2 * seasonal_period else None,
             )
-            fitted = model.fit(optimized=True, remove_bias=True)
+            fitted = model.fit(optimized=True)
 
             # Validation
             val_pred = fitted.forecast(len(test))
             metrics = self._calc_metrics(test, np.array(val_pred))
 
             # Full model for forecast
+            use_seasonal = len(y) >= 2 * seasonal_period
             model_full = ExponentialSmoothing(
                 y,
                 trend="add",
-                seasonal="add",
-                seasonal_periods=seasonal_period,
+                seasonal="add" if use_seasonal else None,
+                seasonal_periods=seasonal_period if use_seasonal else None,
             )
-            fitted_full = model_full.fit(optimized=True, remove_bias=True)
+            fitted_full = model_full.fit(optimized=True)
             forecast_vals = np.array(fitted_full.forecast(periods))
 
             # Confidence interval from residual std
@@ -463,7 +468,3 @@ class Forecaster:
 
 # Singleton
 forecaster = Forecaster()
-
-
-
-

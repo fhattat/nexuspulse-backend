@@ -25,6 +25,10 @@ from langchain.text_splitter import RecursiveCharacterTextSplitter
 from langchain_community.document_loaders import PyPDFLoader
 from langchain_community.vectorstores import Chroma
 from langchain_community.embeddings import HuggingFaceEmbeddings
+try:
+    from chromadb.utils import embedding_functions as chroma_ef
+except Exception:
+    chroma_ef = None
 
 from app.core.config import settings
 
@@ -83,6 +87,16 @@ class RAGPipeline:
                 encode_kwargs={"normalize_embeddings": True},
             )
         return self._embeddings
+
+    @property
+    def _chroma_embedding_fn(self):
+        """Lightweight alternative: ChromaDB default embedding (no torch needed)."""
+        if chroma_ef is not None:
+            try:
+                return chroma_ef.DefaultEmbeddingFunction()
+            except Exception:
+                pass
+        return None
 
     @property
     def llm(self) -> ChatGroq:

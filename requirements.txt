@@ -1,5 +1,4 @@
-﻿# NexusPulse AI - Backend Dependencies
-# =====================================
+# NexusPulse AI - Backend Dependencies (Production Optimized)
 
 # Web Framework
 fastapi==0.115.6
@@ -16,19 +15,21 @@ langchain-community==0.3.14
 pandas==2.2.3
 numpy==1.26.4
 
-# Vector Store (RAG)
-chromadb==0.5.23
-sentence-transformers==3.3.1
+# Vector Store (RAG) - lightweight version
+chromadb==0.4.24
+
+# Embeddings - CPU only, no CUDA
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.2.2+cpu
+sentence-transformers==2.7.0
 
 # PDF Processing
 pypdf==5.1.0
 
 # Visualization
 plotly==5.24.1
-kaleido==0.2.1
 
 # Forecasting
-prophet==1.1.6
 statsmodels==0.14.4
 
 # Utilities
@@ -38,4 +39,3 @@ pydantic-settings>=2.7.1
 
 # CORS
 starlette==0.41.3
-
