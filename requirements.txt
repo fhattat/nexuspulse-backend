@@ -1,4 +1,4 @@
-# NexusPulse AI - Backend Dependencies
+﻿# NexusPulse AI - Backend Dependencies
 # =====================================
 
 # Web Framework
@@ -33,8 +33,9 @@ statsmodels==0.14.4
 
 # Utilities
 python-dotenv==1.0.1
-pydantic==2.10.4
-pydantic-settings==2.7.1
+pydantic>=2.10.4
+pydantic-settings>=2.7.1
 
 # CORS
 starlette==0.41.3
+
